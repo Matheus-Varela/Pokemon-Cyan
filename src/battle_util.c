@@ -52,6 +52,7 @@
 #include "constants/trainers.h"
 #include "constants/weather.h"
 #include "constants/pokemon.h"
+#include "palette.h"
 
 static bool32 TryRemoveScreens(enum BattlerId battler);
 static bool32 IsUnnerveAbilityOnOpposingSide(enum BattlerId battler);
@@ -73,6 +74,25 @@ ARM_FUNC NOINLINE static uq4_12_t PercentToUQ4_12_Floored(u32 percent);
 extern const u8 *const gBattlescriptsForRunningByItem[];
 extern const u8 *const gBattlescriptsForUsingItem[];
 extern const u8 *const gBattlescriptsForSafariActions[];
+
+extern const u16 gMonPalette_Glimmora[];
+extern const u16 gMonPalette_Glimmora_Grass[];
+extern const u16 gMonPalette_Glimmora_Bug[];
+extern const u16 gMonPalette_Glimmora_Fire[];
+extern const u16 gMonPalette_Glimmora_Water[];
+extern const u16 gMonPalette_Glimmora_Ice[];
+extern const u16 gMonPalette_Glimmora_Electric[];
+extern const u16 gMonPalette_Glimmora_Fighting[];
+extern const u16 gMonPalette_Glimmora_Ground[];
+extern const u16 gMonPalette_Glimmora_Rock[];
+extern const u16 gMonPalette_Glimmora_Psychic[];
+extern const u16 gMonPalette_Glimmora_Ghost[];
+extern const u16 gMonPalette_Glimmora_Fairy[];
+extern const u16 gMonPalette_Glimmora_Dark[];
+extern const u16 gMonPalette_Glimmora_Poison[];
+extern const u16 gMonPalette_Glimmora_Steel[];
+extern const u16 gMonPalette_Glimmora_Dragon[];
+extern const u16 gMonPalette_Glimmora_Flying[];
 
 static const u8 sPkblToEscapeFactor[][3] = {
     {
@@ -3841,6 +3861,90 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             {
                 gEffectBattler = gBattlerAbility = battler;
                 SET_BATTLER_TYPE(battler, moveType);
+                switch (moveType)
+                {
+                case TYPE_GRASS:
+                    LoadPalette(gMonPalette_Glimmora_Grass, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_BUG:
+                    LoadPalette(gMonPalette_Glimmora_Bug, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_FIRE:
+                    LoadPalette(gMonPalette_Glimmora_Fire, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+                
+                case TYPE_WATER:
+                    LoadPalette(gMonPalette_Glimmora_Water, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_ICE:
+                    LoadPalette(gMonPalette_Glimmora_Ice, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_ELECTRIC:
+                    LoadPalette(gMonPalette_Glimmora_Electric, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_FIGHTING:
+                    LoadPalette(gMonPalette_Glimmora_Fighting, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_GROUND:
+                    LoadPalette(gMonPalette_Glimmora_Ground, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_ROCK:
+                    LoadPalette(gMonPalette_Glimmora_Rock, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_PSYCHIC:
+                    LoadPalette(gMonPalette_Glimmora_Psychic, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_GHOST:
+                    LoadPalette(gMonPalette_Glimmora_Ghost, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_FAIRY:
+                    LoadPalette(gMonPalette_Glimmora_Fairy, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_DARK:
+                    LoadPalette(gMonPalette_Glimmora_Dark, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_POISON:
+                    LoadPalette(gMonPalette_Glimmora_Poison, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_STEEL:
+                    LoadPalette(gMonPalette_Glimmora_Steel, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_DRAGON:
+                    LoadPalette(gMonPalette_Glimmora_Dragon, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_NORMAL:
+                    LoadPalette(gMonPalette_Glimmora, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_FLYING:
+                    LoadPalette(gMonPalette_Glimmora_Flying, OBJ_PLTT_ID(battler), PLTT_SIZE_4BPP);
+                    break;
+
+                case TYPE_NONE:
+                    break;
+                case TYPE_MYSTERY:
+                    break;
+                case TYPE_STELLAR:
+                    break;
+                case NUMBER_OF_MON_TYPES:
+                    break;
+                
+                }
                 PREPARE_TYPE_BUFFER(gBattleTextBuff1, moveType);
                 BattleScriptCall(BattleScript_ColorChangeActivates);
                 effect++;

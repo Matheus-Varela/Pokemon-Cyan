@@ -1,0 +1,31 @@
+mapscripts DebugArea_MapScripts {}
+
+script DebugArea_EventScript_NPCGivePokemon {
+    lock
+    faceplayer
+    goto_if_set(FLAG_RECEIVED_DEBUG, DebugArea_EventScript_AlreadyReceived)
+    msgbox("Hello! Please take this Pokémon.")
+    closemessage
+    givemon(SPECIES_ALTARIA, 40, ITEM_NONE)
+    if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
+        playfanfare(MUS_OBTAIN_ITEM)
+        msgbox("Tu recebeu um Altaria!")
+        setflag(FLAG_RECEIVED_DEBUG)
+    }
+    elif (var(VAR_RESULT) == MON_GIVEN_TO_PC) {
+        playfanfare(MUS_OBTAIN_ITEM)
+        msgbox("Tu recebeu um Altaria!\nmas tu já tem 6 vagabundo, vai pro pc.")
+        setflag(FLAG_RECEIVED_DEBUG)
+    }
+    else {
+        msgbox("Tá tudo cheio!")
+    }
+    release
+    end
+}
+
+script DebugArea_EventScript_AlreadyReceived {
+    msgbox("Cuida bem dele viu!")
+    release
+    end
+}

@@ -72,7 +72,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sChikoritaEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BAYLEEF}),
     },
-
     [SPECIES_BAYLEEF] =
     {
         .baseHP        = 60,
@@ -140,7 +139,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sBayleefTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MEGANIUM}),
     },
-
     [SPECIES_MEGANIUM] =
     {
         .baseHP        = 80,
@@ -228,7 +226,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sMeganiumFormSpeciesIdTable,
         .formChangeTable = sMeganiumFormChangeTable,
     },
-
 #if P_GEN_9_MEGA_EVOLUTIONS
     [SPECIES_MEGANIUM_MEGA] =
     {
@@ -289,7 +286,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_9_MEGA_EVOLUTIONS
 #endif //P_FAMILY_CHIKORITA
-
 #if P_FAMILY_CYNDAQUIL
     [SPECIES_CYNDAQUIL] =
     {
@@ -360,7 +356,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sCyndaquilEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 14, SPECIES_QUILAVA}),
     },
-
     [SPECIES_QUILAVA] =
     {
         .baseHP        = 58,
@@ -432,7 +427,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
                             #endif
                             ),
     },
-
     [SPECIES_TYPHLOSION] =
     {
         .baseHP        = 78,
@@ -506,7 +500,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sTyphlosionTeachableLearnset,
         .formSpeciesIdTable = sTyphlosionFormSpeciesIdTable,
     },
-
 #if P_HISUIAN_FORMS
     [SPECIES_TYPHLOSION_HISUI] =
     {
@@ -574,7 +567,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_HISUIAN_FORMS
 #endif //P_FAMILY_CYNDAQUIL
-
 #if P_FAMILY_TOTODILE
     [SPECIES_TOTODILE] =
     {
@@ -647,7 +639,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sTotodileEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_CROCONAW}),
     },
-
     [SPECIES_CROCONAW] =
     {
         .baseHP        = 65,
@@ -716,7 +707,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sCroconawTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_FERALIGATR}),
     },
-
     [SPECIES_FERALIGATR] =
     {
         .baseHP        = 85,
@@ -794,7 +784,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sFeraligatrFormSpeciesIdTable,
         .formChangeTable = sFeraligatrFormChangeTable,
     },
-
 #if P_GEN_9_MEGA_EVOLUTIONS
     [SPECIES_FERALIGATR_MEGA] =
     {
@@ -855,7 +844,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_9_MEGA_EVOLUTIONS
 #endif //P_FAMILY_TOTODILE
-
 #if P_FAMILY_SENTRET
     [SPECIES_SENTRET] =
     {
@@ -926,7 +914,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sSentretEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 15, SPECIES_FURRET}),
     },
-
     [SPECIES_FURRET] =
     {
         .baseHP        = 85,
@@ -993,7 +980,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sFurretTeachableLearnset,
     },
 #endif //P_FAMILY_SENTRET
-
 #if P_FAMILY_HOOTHOOT
     [SPECIES_HOOTHOOT] =
     {
@@ -1073,7 +1059,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sHoothootEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_NOCTOWL}),
     },
-
     [SPECIES_NOCTOWL] =
     {
         .baseHP        = 100,
@@ -1146,7 +1131,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sNoctowlTeachableLearnset,
     },
 #endif //P_FAMILY_HOOTHOOT
-
 #if P_FAMILY_LEDYBA
     [SPECIES_LEDYBA] =
     {
@@ -1230,7 +1214,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sLedybaEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_LEDIAN}),
     },
-
     [SPECIES_LEDIAN] =
     {
         .baseHP        = 55,
@@ -1313,7 +1296,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sLedianTeachableLearnset,
     },
 #endif //P_FAMILY_LEDYBA
-
 #if P_FAMILY_SPINARAK
     [SPECIES_SPINARAK] =
     {
@@ -1388,7 +1370,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sSpinarakEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_ARIADOS}),
     },
-
     [SPECIES_ARIADOS] =
     {
         .baseHP        = 70,
@@ -1463,7 +1444,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sAriadosTeachableLearnset,
     },
 #endif //P_FAMILY_SPINARAK
-
 #if P_FAMILY_CHINCHOU
     [SPECIES_CHINCHOU] =
     {
@@ -1536,7 +1516,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sChinchouEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_LANTURN}),
     },
-
     [SPECIES_LANTURN] =
     {
         .baseHP        = 125,
@@ -1607,10 +1586,8 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sLanturnTeachableLearnset,
     },
 #endif //P_FAMILY_CHINCHOU
-
 #if P_FAMILY_TOGEPI
 #define TOGEPI_FAMILY_TYPE1 (P_UPDATED_TYPES >= GEN_6 ? TYPE_FAIRY : TYPE_NORMAL)
-
     [SPECIES_TOGEPI] =
     {
         .baseHP        = 35,
@@ -1680,7 +1657,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sTogepiEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_TOGETIC, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD})}),
     },
-
     [SPECIES_TOGETIC] =
     {
         .baseHP        = 55,
@@ -1751,7 +1727,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_SHINY_STONE, SPECIES_TOGEKISS}),
     #endif
     },
-
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_TOGEKISS] =
     {
@@ -1834,7 +1809,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_TOGEPI
-
 #if P_FAMILY_NATU
     [SPECIES_NATU] =
     {
@@ -1844,28 +1818,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 70,
         .baseSpAttack  = 70,
         .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 190,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 64 : 73,
+        .expYield = 64,
         .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_SYNCHRONIZE, ABILITY_EARLY_BIRD, ABILITY_MAGIC_BOUNCE },
-        .bodyColor = BODY_COLOR_GREEN,
+        .abilities = { ABILITY_HARVEST, ABILITY_EARLY_BIRD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Natu"),
         .cryId = CRY_NATU,
         .natDexNum = NATIONAL_DEX_NATU,
-        .categoryName = _("Tiny Bird"),
+        .categoryName = _("Azure Jay"),
         .height = 2,
         .weight = 20,
         .description = COMPOUND_STRING(
-            "It runs up short trees that grow on the\n"
-            "savanna to peck at new shoots.\n"
-            "A Natu's eyes look as if they are\n"
-            "always observing something."),
+            "Natu estão sempre procurando por\n"
+            "sementes para guardar para o inverno,\n"
+            "de vez em quando, Natu acabam\n"
+            "plantando novas árvores."),
         .pokemonScale = 610,
         .pokemonOffset = 25,
         .trainerScale = 256,
@@ -1906,20 +1880,19 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sNatuLevelUpLearnset,
         .teachableLearnset = sNatuTeachableLearnset,
         .eggMoveLearnset = sNatuEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_XATU}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_XATU}),
     },
-
     [SPECIES_XATU] =
     {
         .baseHP        = 65,
         .baseAttack    = 75,
         .baseDefense   = 70,
         .baseSpeed     = 95,
-        .baseSpAttack  = 95,
+        .baseSpAttack  = 105,
         .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 75,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 165 : 171,
+        .expYield = 165,
         .evYield_Speed = 1,
         .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
@@ -1927,19 +1900,19 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_SYNCHRONIZE, ABILITY_EARLY_BIRD, ABILITY_MAGIC_BOUNCE },
-        .bodyColor = BODY_COLOR_GREEN,
+        .abilities = { ABILITY_HARVEST, ABILITY_EARLY_BIRD, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Xatu"),
         .cryId = CRY_XATU,
         .natDexNum = NATIONAL_DEX_XATU,
-        .categoryName = _("Mystic"),
+        .categoryName = _("Azure Jay"),
         .height = 15,
         .weight = 150,
         .description = COMPOUND_STRING(
-            "It has the enigmatic power of foreseeing\n"
-            "the future. Some people in different lands\n"
-            "have long believed that Xatu are\n"
-            "emissaries from another world."),
+            "Xatu gostam de posar como se fossem\n"
+            "estátuas, é comum ver um Xatu em\n"
+            "cima de um palanque. Muitos dizem que\n"
+            "estão 'Farmando aura' ou sei lá."),
         .pokemonScale = 256,
         .pokemonOffset = 6,
         .trainerScale = 318,
@@ -1965,10 +1938,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Xatu,
         .iconSprite = gMonIcon_Xatu,
         .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
-#if P_GENDER_DIFFERENCES
-        .frontPicFemale = gMonFrontPic_XatuF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(40, 56),
-#endif //P_GENDER_DIFFERENCES
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 9, SHADOW_SIZE_S)
         FOOTPRINT(Xatu)
@@ -1981,18 +1950,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Xatu,
             gShinyOverworldPalette_Xatu
         )
-        OVERWORLD_FEMALE(
-            sPicTable_XatuF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sXatuLevelUpLearnset,
         .teachableLearnset = sXatuTeachableLearnset,
     },
 #endif //P_FAMILY_NATU
-
 #if P_FAMILY_MAREEP
     [SPECIES_MAREEP] =
     {
@@ -2067,7 +2028,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sMareepEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 15, SPECIES_FLAAFFY}),
     },
-
     [SPECIES_FLAAFFY] =
     {
         .baseHP        = 70,
@@ -2137,7 +2097,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sFlaaffyTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_AMPHAROS}),
     },
-
     [SPECIES_AMPHAROS] =
     {
         .baseHP        = 90,
@@ -2215,7 +2174,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sAmpharosFormSpeciesIdTable,
         .formChangeTable = sAmpharosFormChangeTable,
     },
-
 #if P_MEGA_EVOLUTIONS
     [SPECIES_AMPHAROS_MEGA] =
     {
@@ -2290,7 +2248,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_MAREEP
-
 #if P_FAMILY_MARILL
 #if P_GEN_3_CROSS_EVOS
     [SPECIES_AZURILL] =
@@ -2370,7 +2327,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MARILL, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD})}),
     },
 #endif //P_GEN_3_CROSS_EVOS
-
     [SPECIES_MARILL] =
     {
         .baseHP        = 70,
@@ -2443,7 +2399,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sMarillEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_AZUMARILL}),
     },
-
     [SPECIES_AZUMARILL] =
     {
         .baseHP        = 100,
@@ -2528,7 +2483,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
 #endif //P_FAMILY_MARILL
 
 #if P_FAMILY_SUDOWOODO
-#if P_GEN_4_CROSS_EVOS
     [SPECIES_BONSLY] =
     {
         .baseHP        = 50,
@@ -2537,28 +2491,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 10,
         .baseSpAttack  = 10,
         .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_ROCK),
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
         .catchRate = 255,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 58 : 68,
+        .expYield = 58,
         .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_STURDY, ABILITY_ROCK_HEAD, ABILITY_RATTLED },
-        .bodyColor = BODY_COLOR_BROWN,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_STURDY, ABILITY_WATER_ABSORB, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Bonsly"),
         .cryId = CRY_BONSLY,
         .natDexNum = NATIONAL_DEX_BONSLY,
-        .categoryName = _("Bonsai"),
+        .categoryName = _("Mangrove"),
         .height = 5,
         .weight = 150,
         .description = COMPOUND_STRING(
-            "Bonsly prefers an arid atmosphere.\n"
-            "In order to adjust the level of fluids\n"
-            "in its body, it exudes water from its eyes.\n"
-            "This makes it appear to be crying."),
+            "Bonsly vivem nas costas da região,\n"
+            "crescendo em contato direto com a água.\n"
+            "Os Bonsly de Upala são mais calmos\n"
+            "por causa disso."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2599,8 +2553,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sBonslyEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_SUDOWOODO, CONDITIONS({IF_KNOWS_MOVE, MOVE_MIMIC})}),
     },
-#endif //P_GEN_4_CROSS_EVOS
-
     [SPECIES_SUDOWOODO] =
     {
         .baseHP        = 70,
@@ -2609,28 +2561,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 30,
         .baseSpAttack  = 30,
         .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_ROCK),
+        .types = MON_TYPES(TYPE_GRASS, TYPE_WATER),
         .catchRate = 65,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 144 : 135,
+        .expYield = 144,
         .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_STURDY, ABILITY_ROCK_HEAD, ABILITY_RATTLED },
-        .bodyColor = BODY_COLOR_BROWN,
+        .abilities = { ABILITY_STURDY, ABILITY_WATER_ABSORB, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Sudowoodo"),
         .cryId = CRY_SUDOWOODO,
         .natDexNum = NATIONAL_DEX_SUDOWOODO,
-        .categoryName = _("Imitation"),
+        .categoryName = _("Mangrove"),
         .height = 12,
         .weight = 380,
         .description = COMPOUND_STRING(
-            "It mimics a tree to avoid being attacked\n"
-            "by enemies. But since its forelegs\n"
-            "remain green throughout the year, it is\n"
-            "easily identified as a fake in the winter."),
+            "Sudowoodo finalmente realisam seu\n"
+            "sonho de ser uma árvore de verdade,\n"
+            "mas em troca esses pokemon tem que\n"
+            "passar boa parte de seu dia na água."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -2655,12 +2607,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Sudowoodo,
         .iconSprite = gMonIcon_Sudowoodo,
         .iconPalIndex = 1,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_SudowoodoF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
-        .backPicFemale = gMonBackPic_SudowoodoF,
-        .backPicSizeFemale = MON_COORDS_SIZE(48, 56),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 7, SHADOW_SIZE_S)
         FOOTPRINT(Sudowoodo)
@@ -2673,19 +2619,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Sudowoodo,
             gShinyOverworldPalette_Sudowoodo
         )
-        OVERWORLD_FEMALE(
-            sPicTable_SudowoodoF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sSudowoodoLevelUpLearnset,
         .teachableLearnset = sSudowoodoTeachableLearnset,
-        .eggMoveLearnset = sSudowoodoEggMoveLearnset,
     },
 #endif //P_FAMILY_SUDOWOODO
-
 #if P_FAMILY_HOPPIP
     [SPECIES_HOPPIP] =
     {
@@ -2761,7 +2698,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sHoppipEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_SKIPLOOM}),
     },
-
     [SPECIES_SKIPLOOM] =
     {
         .baseHP        = 55,
@@ -2839,7 +2775,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sSkiploomTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 27, SPECIES_JUMPLUFF}),
     },
-
     [SPECIES_JUMPLUFF] =
     {
         .baseHP        = 75,
@@ -2923,7 +2858,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sJumpluffTeachableLearnset,
     },
 #endif //P_FAMILY_HOPPIP
-
 #if P_FAMILY_AIPOM
     [SPECIES_AIPOM] =
     {
@@ -2933,28 +2867,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 85,
         .baseSpAttack  = 40,
         .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_NORMAL),
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
         .catchRate = 45,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 72 : 94,
+        .expYield = 72,
         .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_PICKUP, ABILITY_SKILL_LINK },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .abilities = { ABILITY_HARVEST, ABILITY_PICKUP, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Aipom"),
         .cryId = CRY_AIPOM,
         .natDexNum = NATIONAL_DEX_AIPOM,
-        .categoryName = _("Long Tail"),
+        .categoryName = _("Tamarin"),
         .height = 8,
         .weight = 115,
         .description = COMPOUND_STRING(
-            "Its tail ends with a dexterous, handlike\n"
-            "appendage. However, because it uses the\n"
-            "tail so much, Aipom's real hands have\n"
-            "become rather clumsy."),
+            "Aipom adoram provar coisas novas,\n"
+            "mas o que acontece quando esses pokemon\n"
+            "querem comer algo de novo? Aipom então\n"
+            "começaram a brincar com as sementes."),
         .pokemonScale = 363,
         .pokemonOffset = 6,
         .trainerScale = 256,
@@ -2975,12 +2909,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Aipom,
         .iconSprite = gMonIcon_Aipom,
         .iconPalIndex = 2,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_AipomF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(32, 64),
-        .backPicFemale = gMonBackPic_AipomF,
-        .backPicSizeFemale = MON_COORDS_SIZE(64, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 12, SHADOW_SIZE_S)
         FOOTPRINT(Aipom)
@@ -2993,22 +2921,11 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Aipom,
             gShinyOverworldPalette_Aipom
         )
-        OVERWORLD_FEMALE(
-            sPicTable_AipomF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sAipomLevelUpLearnset,
         .teachableLearnset = sAipomTeachableLearnset,
         .eggMoveLearnset = sAipomEggMoveLearnset,
-    #if P_GEN_4_CROSS_EVOS
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_AMBIPOM, CONDITIONS({IF_KNOWS_MOVE, MOVE_DOUBLE_HIT})}),
-    #endif
     },
-
-#if P_GEN_4_CROSS_EVOS
     [SPECIES_AMBIPOM] =
     {
         .baseHP        = 75,
@@ -3017,28 +2934,27 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 115,
         .baseSpAttack  = 60,
         .baseSpDefense = 66,
-        .types = MON_TYPES(TYPE_NORMAL),
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
         .catchRate = 45,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 169 : 186,
+        .expYield = 169,
         .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = 100,
         .growthRate = GROWTH_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_TECHNICIAN, ABILITY_PICKUP, ABILITY_SKILL_LINK },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .abilities = { ABILITY_HARVEST, ABILITY_TECHNICIAN, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Ambipom"),
         .cryId = CRY_AMBIPOM,
         .natDexNum = NATIONAL_DEX_AMBIPOM,
-        .categoryName = _("Long Tail"),
+        .categoryName = _("Tamarin"),
         .height = 12,
         .weight = 203,
         .description = COMPOUND_STRING(
-            "They live on large trees. Split into two,\n"
-            "the tails are so adept at handling and\n"
-            "doing things, Ambipom rarely uses\n"
-            "its hands now."),
+            "Ambipom têm o conhecimento sobre todos\n"
+            "os tipos de vegetais, e sabe bem\n"
+            "como cada deve estar para crescer."),
         .pokemonScale = 282,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -3060,12 +2976,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Ambipom,
         .iconSprite = gMonIcon_Ambipom,
         .iconPalIndex = 2,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_AmbipomF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
-        .backPicFemale = gMonBackPic_AmbipomF,
-        .backPicSizeFemale = MON_COORDS_SIZE(64, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 13, SHADOW_SIZE_S)
         FOOTPRINT(Ambipom)
@@ -3078,19 +2988,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Ambipom,
             gShinyOverworldPalette_Ambipom
         )
-        OVERWORLD_FEMALE(
-            sPicTable_AmbipomF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sAmbipomLevelUpLearnset,
         .teachableLearnset = sAmbipomTeachableLearnset,
     },
-#endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_AIPOM
-
 #if P_FAMILY_SUNKERN
     [SPECIES_SUNKERN] =
     {
@@ -3167,7 +3068,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sSunkernEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_SUN_STONE, SPECIES_SUNFLORA}),
     },
-
     [SPECIES_SUNFLORA] =
     {
         .baseHP        = 75,
@@ -3239,39 +3139,38 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sSunfloraTeachableLearnset,
     },
 #endif //P_FAMILY_SUNKERN
-
 #if P_FAMILY_YANMA
     [SPECIES_YANMA] =
     {
         .baseHP        = 65,
-        .baseAttack    = 65,
+        .baseAttack    = 75,
         .baseDefense   = 45,
         .baseSpeed     = 95,
-        .baseSpAttack  = 75,
+        .baseSpAttack  = 65,
         .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_BUG, TYPE_DRAGON),
         .catchRate = 75,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 78 : 147,
-        .evYield_Speed = (P_UPDATED_EVS >= GEN_4) ? 1 : 2,
+        .expYield = 78,
+        .evYield_Speed = 1,
         .itemRare = ITEM_WIDE_LENS,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_SPEED_BOOST, ABILITY_COMPOUND_EYES, ABILITY_FRISK },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_WIND_RIDER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Yanma"),
         .cryId = CRY_YANMA,
         .natDexNum = NATIONAL_DEX_YANMA,
-        .categoryName = _("Clear Wing"),
+        .categoryName = _("Dragonfly"),
         .height = 12,
         .weight = 380,
         .description = COMPOUND_STRING(
-            "It can see 360 degrees without moving\n"
-            "its eyes. It is a great flier capable of\n"
-            "making sudden stops and turning midair to\n"
-            "quickly chase down targeted prey."),
+            "As asas de Yanma são conectadas,\n"
+            "evitando que esse pokemon possa voar\n"
+            "por conta própria, por isso, Yanma\n"
+            "usam a força do vento para voar."),
         .pokemonScale = 274,
         .pokemonOffset = -1,
         .trainerScale = 256,
@@ -3328,23 +3227,19 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sYanmaLevelUpLearnset,
         .teachableLearnset = sYanmaTeachableLearnset,
         .eggMoveLearnset = sYanmaEggMoveLearnset,
-    #if P_GEN_4_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_YANMEGA, CONDITIONS({IF_KNOWS_MOVE, MOVE_ANCIENT_POWER})}),
-    #endif
+        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_YANMEGA, CONDITIONS({IF_KNOWS_MOVE, MOVE_ANCIENT_POWER})})
     },
-
-#if P_GEN_4_CROSS_EVOS
     [SPECIES_YANMEGA] =
     {
         .baseHP        = 86,
-        .baseAttack    = 76,
+        .baseAttack    = 106,
         .baseDefense   = 86,
-        .baseSpeed     = 95,
-        .baseSpAttack  = 116,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 66,
         .baseSpDefense = 56,
-        .types = MON_TYPES(TYPE_BUG, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_BUG, TYPE_DRAGON),
         .catchRate = 30,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 180 : 198,
+        .expYield = 180,
         .evYield_Attack = 2,
         .itemRare = ITEM_WIDE_LENS,
         .genderRatio = PERCENT_FEMALE(50),
@@ -3352,19 +3247,19 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_SPEED_BOOST, ABILITY_TINTED_LENS, ABILITY_FRISK },
-        .bodyColor = BODY_COLOR_GREEN,
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_WIND_RIDER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Yanmega"),
         .cryId = CRY_YANMEGA,
         .natDexNum = NATIONAL_DEX_YANMEGA,
-        .categoryName = _("Ogre Darner"),
+        .categoryName = _("Dragonfly"),
         .height = 19,
         .weight = 515,
         .description = COMPOUND_STRING(
-            "This six-legged Pokémon is easily capable\n"
-            "of transporting an adult in flight. It is\n"
-            "adept at biting apart foes while flying\n"
-            "by at high speed."),
+            "Yanmega não mais depender do vento para\n"
+            "voar, ao invés disso, esse pokemon gera\n"
+            "o próprio vento, sendo praticamente uma\n"
+            "uma força dos ares."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -3425,9 +3320,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sYanmegaLevelUpLearnset,
         .teachableLearnset = sYanmegaTeachableLearnset,
     },
-#endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_YANMA
-
 #if P_FAMILY_WOOPER
     [SPECIES_WOOPER] =
     {
@@ -3511,7 +3404,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sWooperFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_QUAGSIRE}),
     },
-
     [SPECIES_QUAGSIRE] =
     {
         .baseHP        = 95,
@@ -3590,7 +3482,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sQuagsireLevelUpLearnset,
         .teachableLearnset = sQuagsireTeachableLearnset,
     },
-
 #if P_PALDEAN_FORMS
     [SPECIES_WOOPER_PALDEA] =
     {
@@ -3658,7 +3549,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sWooperFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_CLODSIRE}),
     },
-
     [SPECIES_CLODSIRE] =
     {
         .baseHP        = 130,
@@ -3723,7 +3613,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_PALDEAN_FORMS
 #endif //P_FAMILY_WOOPER
-
 #if P_FAMILY_MURKROW
     [SPECIES_MURKROW] =
     {
@@ -3813,7 +3702,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_HONCHKROW}),
     #endif
     },
-
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_HONCHKROW] =
     {
@@ -3884,7 +3772,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_MURKROW
-
 #if P_FAMILY_MISDREAVUS
     [SPECIES_MISDREAVUS] =
     {
@@ -3965,7 +3852,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_MISMAGIUS}),
     #endif
     },
-
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_MISMAGIUS] =
     {
@@ -4044,7 +3930,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_MISDREAVUS
-
 #if P_FAMILY_UNOWN
 #define UNOWN_MISC_INFO(letter, _noFlip, frontWidth, frontHeight, backWidth, backHeight, backYOffset)   \
     {                                                                                                   \
@@ -4109,7 +3994,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sUnownTeachableLearnset,                                                   \
         .formSpeciesIdTable = sUnownFormSpeciesIdTable,                                                 \
     }
-
     [SPECIES_UNOWN]             = UNOWN_MISC_INFO(A,           FALSE, 24, 40, 24, 48,  8 ),
     [SPECIES_UNOWN_B]           = UNOWN_MISC_INFO(B,           TRUE,  24, 32, 40, 48,  9 ),
     [SPECIES_UNOWN_C]           = UNOWN_MISC_INFO(C,           TRUE,  32, 32, 48, 56,  6 ),
@@ -4139,7 +4023,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     [SPECIES_UNOWN_EXCLAMATION] = UNOWN_MISC_INFO(Exclamation, FALSE, 24, 40, 24, 56,  6 ),
     [SPECIES_UNOWN_QUESTION]    = UNOWN_MISC_INFO(Question,    TRUE,  24, 40, 32, 56,  6 ),
 #endif //P_FAMILY_UNOWN
-
 #if P_FAMILY_WOBBUFFET
 #if P_GEN_3_CROSS_EVOS
     [SPECIES_WYNAUT] =
@@ -4214,7 +4097,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 15, SPECIES_WOBBUFFET}),
     },
 #endif //P_GEN_3_CROSS_EVOS
-
     [SPECIES_WOBBUFFET] =
     {
         .baseHP        = 190,
@@ -4302,7 +4184,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sWobbuffetTeachableLearnset,
     },
 #endif //P_FAMILY_WOBBUFFET
-
 #if P_FAMILY_GIRAFARIG
     [SPECIES_GIRAFARIG] =
     {
@@ -4387,7 +4268,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_FARIGIRAF, CONDITIONS({IF_KNOWS_MOVE, MOVE_TWIN_BEAM})}),
     #endif
     },
-
 #if P_GEN_9_CROSS_EVOS
     [SPECIES_FARIGIRAF] =
     {
@@ -4453,7 +4333,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_9_CROSS_EVOS
 #endif //P_FAMILY_GIRAFARIG
-
 #if P_FAMILY_PINECO
     [SPECIES_PINECO] =
     {
@@ -4463,28 +4342,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 15,
         .baseSpAttack  = 35,
         .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_BUG),
+        .types = MON_TYPES(TYPE_BUG, TYPE_ROCK),
         .catchRate = 190,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 58 : 60,
+        .expYield = 58,
         .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_OVERCOAT },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_STURDY, ABILITY_OVERCOAT, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Pineco"),
         .cryId = CRY_PINECO,
         .natDexNum = NATIONAL_DEX_PINECO,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Chestnut"),
         .height = 6,
         .weight = 72,
         .description = COMPOUND_STRING(
-            "A Pineco hangs from a tree branch and\n"
-            "waits for prey. While eating, if it is\n"
-            "disturbed by someone shaking its tree, it\n"
-            "falls on the ground and suddenly explodes."),
+            "Pineco atiram as sementes em seu\n"
+            "corpo como projéteis contra possíveis\n"
+            "presas, essas sementes são duras\n"
+            "como pedra."),
         .pokemonScale = 445,
         .pokemonOffset = 2,
         .trainerScale = 256,
@@ -4526,9 +4405,8 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sPinecoLevelUpLearnset,
         .teachableLearnset = sPinecoTeachableLearnset,
         .eggMoveLearnset = sPinecoEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 31, SPECIES_FORRETRESS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 41, SPECIES_FORRETRESS}),
     },
-
     [SPECIES_FORRETRESS] =
     {
         .baseHP        = 75,
@@ -4537,28 +4415,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 40,
         .baseSpAttack  = 60,
         .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_BUG, TYPE_STEEL),
+        .types = MON_TYPES(TYPE_BUG, TYPE_ROCK),
         .catchRate = 75,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 163 : 118,
+        .expYield = 163,
         .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_OVERCOAT },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .abilities = { ABILITY_STURDY, ABILITY_OVERCOAT, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Forretress"),
         .cryId = CRY_FORRETRESS,
         .natDexNum = NATIONAL_DEX_FORRETRESS,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Chestnut"),
         .height = 12,
         .weight = 1258,
         .description = COMPOUND_STRING(
-            "It keeps itself inside its steel shell.\n"
-            "The shell is opened when it is catching\n"
-            "prey, but it is so quick that the shell's\n"
-            "inside cannot be seen."),
+            "Forretress se escondem em suas cascas\n"
+            "feitas de castanha, parecendo uma\n"
+            "castanha gigante, e agindo como uma\n"
+            "bomba relógio."),
         .pokemonScale = 293,
         .pokemonOffset = 5,
         .trainerScale = 256,
@@ -4597,7 +4475,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sForretressTeachableLearnset,
     },
 #endif //P_FAMILY_PINECO
-
 #if P_FAMILY_DUNSPARCE
     [SPECIES_DUNSPARCE] =
     {
@@ -4678,7 +4555,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
                                 {EVO_LEVEL, 0, SPECIES_DUDUNSPARCE_THREE_SEGMENT, CONDITIONS({IF_KNOWS_MOVE, MOVE_HYPER_DRILL}, {IF_PID_MODULO_100_EQ, 0})}),
     #endif
     },
-
 #if P_GEN_9_CROSS_EVOS
     [SPECIES_DUDUNSPARCE_TWO_SEGMENT] =
     {
@@ -4743,7 +4619,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sDudunsparceTeachableLearnset,
         .formSpeciesIdTable = sDudunsparceFormSpeciesIdTable,
     },
-
     [SPECIES_DUDUNSPARCE_THREE_SEGMENT] =
     {
         .baseHP        = 125,
@@ -4809,7 +4684,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_9_CROSS_EVOS
 #endif //P_FAMILY_DUNSPARCE
-
 #if P_FAMILY_GLIGAR
     [SPECIES_GLIGAR] =
     {
@@ -4895,7 +4769,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
                                 {EVO_ITEM, ITEM_RAZOR_FANG, SPECIES_GLISCOR, CONDITIONS({IF_TIME, TIME_NIGHT})}),
     #endif
     },
-
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_GLISCOR] =
     {
@@ -4967,7 +4840,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_GLIGAR
-
 #if P_FAMILY_SNUBBULL
     [SPECIES_SNUBBULL] =
     {
@@ -5040,7 +4912,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sSnubbullEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_GRANBULL}),
     },
-
     [SPECIES_GRANBULL] =
     {
         .baseHP        = 90,
@@ -5115,7 +4986,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sGranbullTeachableLearnset,
     },
 #endif //P_FAMILY_SNUBBULL
-
 #if P_FAMILY_QWILFISH
     [SPECIES_QWILFISH] =
     {
@@ -5197,7 +5067,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sQwilfishEggMoveLearnset,
         .formSpeciesIdTable = sQwilfishFormSpeciesIdTable,
     },
-
 #if P_HISUIAN_FORMS
     [SPECIES_QWILFISH_HISUI] =
     {
@@ -5268,7 +5137,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sQwilfishFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_OVERQWIL, CONDITIONS({IF_KNOWS_MOVE, MOVE_BARB_BARRAGE})}),
     },
-
     [SPECIES_OVERQWIL] =
     {
         .baseHP        = 85,
@@ -5298,7 +5166,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .description = COMPOUND_STRING(
             "Its lancelike spikes and savage\n"
             "temperament have earned it the\n"
-            "nickname “Sea Fiend”.\n"
+            "nickname Sea Fiend.\n"
             "It slurps up poison to nourish itself."),
         .pokemonScale = 257,
         .pokemonOffset = 10,
@@ -5334,7 +5202,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_HISUIAN_FORMS
 #endif //P_FAMILY_QWILFISH
-
 #if P_FAMILY_SHUCKLE
     [SPECIES_SHUCKLE] =
     {
@@ -5411,38 +5278,37 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sShuckleEggMoveLearnset,
     },
 #endif //P_FAMILY_SHUCKLE
-
 #if P_FAMILY_HERACROSS
     [SPECIES_HERACROSS] =
     {
         .baseHP        = 80,
-        .baseAttack    = 125,
+        .baseAttack    = 45,
         .baseDefense   = 75,
         .baseSpeed     = 85,
-        .baseSpAttack  = 40,
+        .baseSpAttack  = 120,
         .baseSpDefense = 95,
-        .types = MON_TYPES(TYPE_BUG, TYPE_FIGHTING),
+        .types = MON_TYPES(TYPE_BUG, TYPE_ICE),
         .catchRate = 45,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 175 : 200,
-        .evYield_Attack = 2,
+        .expYield = 175,
+        .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 25,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_SWARM, ABILITY_GUTS, ABILITY_MOXIE },
+        .abilities = { ABILITY_SWARM, ABILITY_GUTS, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Heracross"),
         .cryId = CRY_HERACROSS,
         .natDexNum = NATIONAL_DEX_HERACROSS,
-        .categoryName = _("Single Horn"),
+        .categoryName = _("Beetle"),
         .height = 15,
         .weight = 540,
         .description = COMPOUND_STRING(
-            "They gather in forests seeking the sweet\n"
-            "sap of trees. It is completely clad in a\n"
-            "steel-hard shell. It is proud of its horn,\n"
-            "which it uses to fling foes."),
+            "Heracross trazem uma brisa gelada\n"
+            "quando chegam, deixando sua presença\n"
+            "clara. Esses pokemon são extremamente\n"
+            "orgulhosos."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5466,12 +5332,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Heracross,
         .iconSprite = gMonIcon_Heracross,
         .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_HeracrossF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
-        .backPicFemale = gMonBackPic_HeracrossF,
-        .backPicSizeFemale = MON_COORDS_SIZE(48, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 10, SHADOW_SIZE_M)
         FOOTPRINT(Heracross)
@@ -5484,20 +5344,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Heracross,
             gShinyOverworldPalette_Heracross
         )
-        OVERWORLD_FEMALE(
-            sPicTable_HeracrossF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sHeracrossLevelUpLearnset,
         .teachableLearnset = sHeracrossTeachableLearnset,
         .eggMoveLearnset = sHeracrossEggMoveLearnset,
-        .formSpeciesIdTable = sHeracrossFormSpeciesIdTable,
-        .formChangeTable = sHeracrossFormChangeTable,
     },
-
 #if P_MEGA_EVOLUTIONS
     [SPECIES_HERACROSS_MEGA] =
     {
@@ -5573,7 +5423,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_HERACROSS
-
 #if P_FAMILY_SNEASEL
     [SPECIES_SNEASEL] =
     {
@@ -5583,9 +5432,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 115,
         .baseSpAttack  = 35,
         .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_DARK, TYPE_ICE),
+        .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 60,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 86 : 132,
+        .expYield = 86,
         .evYield_Speed = 1,
         .itemRare = ITEM_QUICK_CLAW,
         .genderRatio = PERCENT_FEMALE(50),
@@ -5593,20 +5442,19 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .friendship = 35,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_INNER_FOCUS, ABILITY_KEEN_EYE, ABILITY_PICKPOCKET },
-        .bodyColor = BODY_COLOR_BLACK,
+        .abilities = { ABILITY_INSOMNIA, ABILITY_PICKUP, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .noFlip = TRUE,
         .speciesName = _("Sneasel"),
         .cryId = CRY_SNEASEL,
         .natDexNum = NATIONAL_DEX_SNEASEL,
-        .categoryName = _("Sharp Claw"),
+        .categoryName = _("Paca"),
         .height = 9,
         .weight = 280,
         .description = COMPOUND_STRING(
-            "A Sneasel scales trees by punching its\n"
-            "hooked claws into the bark. It seeks out\n"
-            "unguarded nests and steals eggs for food\n"
-            "while the parents are away."),
+            "Sneasel andam pela noite procurando\n"
+            "lixo parar catar, não gostam nem um\n"
+            "pouco de restos em seu habitat."),
         .pokemonScale = 413,
         .pokemonOffset = -3,
         .trainerScale = 256,
@@ -5631,12 +5479,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Sneasel,
         .iconSprite = gMonIcon_Sneasel,
         .iconPalIndex = 0,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_SneaselF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(56, 48),
-        .backPicFemale = gMonBackPic_SneaselF,
-        .backPicSizeFemale = MON_COORDS_SIZE(64, 64),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 5, SHADOW_SIZE_S)
         FOOTPRINT(Sneasel)
@@ -5649,24 +5491,12 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Sneasel,
             gShinyOverworldPalette_Sneasel
         )
-        OVERWORLD_FEMALE(
-            sPicTable_SneaselF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following_Asym
-        )
         .levelUpLearnset = sSneaselLevelUpLearnset,
         .teachableLearnset = sSneaselTeachableLearnset,
         .eggMoveLearnset = sSneaselEggMoveLearnset,
         .formSpeciesIdTable = sSneaselFormSpeciesIdTable,
-    #if P_GEN_4_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_WEAVILE, CONDITIONS({IF_TIME, TIME_NIGHT}, {IF_HOLD_ITEM, ITEM_RAZOR_CLAW})},
-                                {EVO_ITEM, ITEM_RAZOR_CLAW, SPECIES_WEAVILE, CONDITIONS({IF_TIME, TIME_NIGHT})}),
-    #endif
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_RAZOR_CLAW, SPECIES_WEAVILE, CONDITIONS({IF_TIME, TIME_NIGHT})}),
     },
-
-#if P_GEN_4_CROSS_EVOS
     [SPECIES_WEAVILE] =
     {
         .baseHP        = 70,
@@ -5675,9 +5505,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 125,
         .baseSpAttack  = 45,
         .baseSpDefense = 85,
-        .types = MON_TYPES(TYPE_DARK, TYPE_ICE),
+        .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
         .catchRate = 45,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 179 : 199,
+        .expYield = 179,
         .evYield_Attack = 1,
         .evYield_Speed = 1,
         .itemRare = ITEM_QUICK_CLAW,
@@ -5686,19 +5516,18 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .friendship = 35,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_PICKPOCKET },
-        .bodyColor = BODY_COLOR_BLACK,
+        .abilities = { ABILITY_INSOMNIA, ABILITY_PICKUP, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Weavile"),
         .cryId = CRY_WEAVILE,
         .natDexNum = NATIONAL_DEX_WEAVILE,
-        .categoryName = _("Sharp Claw"),
+        .categoryName = _("Paca"),
         .height = 11,
         .weight = 340,
         .description = COMPOUND_STRING(
-            "They travel in groups of four or five,\n"
-            "leaving signs for one another on trees\n"
-            "and rocks. They bring down their prey\n"
-            "with coordinated attacks."),
+            "Weavile são ditos como os protetores\n"
+            "da serra, liderando grupos de Sneasel\n"
+            "para recolherem o lixo da região."),
         .pokemonScale = 320,
         .pokemonOffset = 7,
         .trainerScale = 256,
@@ -5719,12 +5548,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Weavile,
         .iconSprite = gMonIcon_Weavile,
         .iconPalIndex = 0,
-#if P_GENDER_DIFFERENCES
-        .frontPicFemale = gMonFrontPic_WeavileF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(56, 56),
-        .backPicFemale = gMonBackPic_WeavileF,
-        .backPicSizeFemale = MON_COORDS_SIZE(64, 64),
-#endif //P_GENDER_DIFFERENCES
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-4, 10, SHADOW_SIZE_M)
         FOOTPRINT(Weavile)
@@ -5737,18 +5560,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Weavile,
             gShinyOverworldPalette_Weavile
         )
-        OVERWORLD_FEMALE(
-            sPicTable_WeavileF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sWeavileLevelUpLearnset,
         .teachableLearnset = sWeavileTeachableLearnset,
     },
-#endif //P_GEN_4_CROSS_EVOS
-
 #if P_HISUIAN_FORMS
     [SPECIES_SNEASEL_HISUI] =
     {
@@ -5832,7 +5646,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_SNEASLER, CONDITIONS({IF_NOT_TIME, TIME_NIGHT}, {IF_HOLD_ITEM, ITEM_RAZOR_CLAW})},
                                 {EVO_ITEM, ITEM_RAZOR_CLAW, SPECIES_SNEASLER, CONDITIONS({IF_NOT_TIME, TIME_NIGHT})}),
     },
-
     [SPECIES_SNEASLER] =
     {
         .baseHP        = 80,
@@ -5898,7 +5711,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_HISUIAN_FORMS
 #endif //P_FAMILY_SNEASEL
-
 #if P_FAMILY_TEDDIURSA
     [SPECIES_TEDDIURSA] =
     {
@@ -5973,7 +5785,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sTeddiursaEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_URSARING}),
     },
-
     [SPECIES_URSARING] =
     {
         .baseHP        = 90,
@@ -6060,7 +5871,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
                                 {EVO_NONE, 0, SPECIES_URSALUNA_BLOODMOON}),
     #endif
     },
-
 #if P_GEN_8_CROSS_EVOS
     [SPECIES_URSALUNA] =
     {
@@ -6125,7 +5935,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sUrsalunaTeachableLearnset,
         .formSpeciesIdTable = sUrsalunaFormSpeciesIdTable,
     },
-
     [SPECIES_URSALUNA_BLOODMOON] =
     {
         .baseHP        = 113,
@@ -6183,7 +5992,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_8_CROSS_EVOS
 #endif //P_FAMILY_TEDDIURSA
-
 #if P_FAMILY_SLUGMA
     [SPECIES_SLUGMA] =
     {
@@ -6191,30 +5999,30 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseAttack    = 40,
         .baseDefense   = 40,
         .baseSpeed     = 20,
-        .baseSpAttack  = 70,
-        .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_FIRE),
+        .baseSpAttack  = 90,
+        .baseSpDefense = 20,
+        .types = MON_TYPES(TYPE_ICE),
         .catchRate = 190,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 50 : 78,
+        .expYield = 50,
         .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_MAGMA_ARMOR, ABILITY_FLAME_BODY, ABILITY_WEAK_ARMOR },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_OWN_TEMPO, ABILITY_ICE_BODY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Slugma"),
         .cryId = CRY_SLUGMA,
         .natDexNum = NATIONAL_DEX_SLUGMA,
-        .categoryName = _("Lava"),
+        .categoryName = _("Beer"),
         .height = 7,
         .weight = 350,
         .description = COMPOUND_STRING(
-            "It is a species of Pokémon that lives in\n"
-            "volcanic areas. If its body cools, its skin\n"
-            "hardens and immobilizes it. To avoid that,\n"
-            "it sleeps near magma."),
+            "Slugma parecem sempre estar tontos,\n"
+            "como se estivessem em seu próprio mundo.\n"
+            "é comum velos dando de cara nas paredes\n"
+            "e rastejando estranho."),
         .pokemonScale = 329,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -6253,46 +6061,39 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sSlugmaLevelUpLearnset,
         .teachableLearnset = sSlugmaTeachableLearnset,
         .eggMoveLearnset = sSlugmaEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_MAGCARGO}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_MAGCARGO}),
     },
-
     [SPECIES_MAGCARGO] =
     {
-        .baseHP        = P_UPDATED_STATS >= GEN_7 ? 60 : 50,
+        .baseHP        = 60,
         .baseAttack    = 50,
         .baseDefense   = 120,
         .baseSpeed     = 30,
-        .baseSpAttack  = P_UPDATED_STATS >= GEN_7 ? 90 : 80,
-        .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_FIRE, TYPE_ROCK),
+        .baseSpAttack  = 130,
+        .baseSpDefense = 40,
+        .types = MON_TYPES(TYPE_ICE, TYPE_STEEL),
         .catchRate = 75,
-    #if P_UPDATED_EXP_YIELDS >= GEN_7
         .expYield = 151,
-    #elif P_UPDATED_EXP_YIELDS >= GEN_5
-        .expYield = 144,
-    #else
-        .expYield = 154,
-    #endif
-        .evYield_Defense = 2,
+        .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_MAGMA_ARMOR, ABILITY_FLAME_BODY, ABILITY_WEAK_ARMOR },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_OWN_TEMPO, ABILITY_ICE_BODY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .noFlip = TRUE,
         .speciesName = _("Magcargo"),
         .cryId = CRY_MAGCARGO,
         .natDexNum = NATIONAL_DEX_MAGCARGO,
-        .categoryName = _("Lava"),
+        .categoryName = _("Beer"),
         .height = 8,
         .weight = 550,
         .description = COMPOUND_STRING(
-            "The shell on its back is made of hardened\n"
-            "magma. Tens of thousands of years spent\n"
-            "living in volcanic craters have turned\n"
-            "Magcargo's bodies into magma."),
+            "Magcargo é parceiro comum de quem só\n"
+            "quer relaxar, mas se tiver muito\n"
+            "Magcargo no lugar... é comum as coisas\n"
+            "ficarem estranhas."),
         .pokemonScale = 332,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -6332,7 +6133,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sMagcargoTeachableLearnset,
     },
 #endif //P_FAMILY_SLUGMA
-
 #if P_FAMILY_SWINUB
     [SPECIES_SWINUB] =
     {
@@ -6407,7 +6207,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sSwinubEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_PILOSWINE}),
     },
-
     [SPECIES_PILOSWINE] =
     {
         .baseHP        = 100,
@@ -6496,7 +6295,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MAMOSWINE, CONDITIONS({IF_KNOWS_MOVE, MOVE_ANCIENT_POWER})}),
     #endif
     },
-
 #if P_GEN_4_CROSS_EVOS
     [SPECIES_MAMOSWINE] =
     {
@@ -6583,7 +6381,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_SWINUB
-
 #if P_FAMILY_CORSOLA
     [SPECIES_CORSOLA] =
     {
@@ -6663,7 +6460,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sCorsolaEggMoveLearnset,
         .formSpeciesIdTable = sCorsolaFormSpeciesIdTable,
     },
-
 #if P_GALARIAN_FORMS
     [SPECIES_CORSOLA_GALAR] =
     {
@@ -6731,7 +6527,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sCorsolaFormSpeciesIdTable,
         .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_CURSOLA}),
     },
-
     [SPECIES_CURSOLA] =
     {
         .baseHP        = 60,
@@ -6797,7 +6592,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GALARIAN_FORMS
 #endif //P_FAMILY_CORSOLA
-
 #if P_FAMILY_REMORAID
     [SPECIES_REMORAID] =
     {
@@ -6871,7 +6665,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sRemoraidEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_OCTILLERY}),
     },
-
     [SPECIES_OCTILLERY] =
     {
         .baseHP        = 75,
@@ -6959,7 +6752,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sOctilleryTeachableLearnset,
     },
 #endif //P_FAMILY_REMORAID
-
 #if P_FAMILY_DELIBIRD
     [SPECIES_DELIBIRD] =
     {
@@ -7030,39 +6822,37 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sDelibirdEggMoveLearnset,
     },
 #endif //P_FAMILY_DELIBIRD
-
 #if P_FAMILY_MANTINE
-#if P_GEN_4_CROSS_EVOS
     [SPECIES_MANTYKE] =
     {
         .baseHP        = 45,
-        .baseAttack    = 20,
-        .baseDefense   = 50,
+        .baseAttack    = 60,
+        .baseDefense   = 120,
         .baseSpeed     = 50,
-        .baseSpAttack  = 60,
-        .baseSpDefense = 120,
-        .types = MON_TYPES(TYPE_WATER, TYPE_FLYING),
+        .baseSpAttack  = 20,
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_POISON, TYPE_FIGHTING),
         .catchRate = 25,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 69 : 108,
-        .evYield_SpDefense = 1,
+        .expYield = 69,
+        .evYield_Defense = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 25,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_WATER_ABSORB, ABILITY_WATER_VEIL },
-        .bodyColor = BODY_COLOR_BLUE,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1),
+        .abilities = { ABILITY_POISON_POINT, ABILITY_WATER_VEIL, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Mantyke"),
         .cryId = CRY_MANTYKE,
         .natDexNum = NATIONAL_DEX_MANTYKE,
-        .categoryName = _("Kite"),
+        .categoryName = _("StingRay"),
         .height = 10,
         .weight = 650,
         .description = COMPOUND_STRING(
-            "When it swims close to the surface\n"
-            "of the ocean, people aboard ships are\n"
-            "able to observe the pattern on its back.\n"
-            "It often swims in a school of Remoraid."),
+            "Muitos Mantyke foram procurados\n"
+            "para serem comercializados ilegalmente\n"
+            "mundo a fora. Agora, esses pokemon\n"
+            "tentam revidar contra as pessoas."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -7100,47 +6890,39 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sMantykeLevelUpLearnset,
         .teachableLearnset = sMantykeTeachableLearnset,
         .eggMoveLearnset = sMantykeEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_MANTINE, CONDITIONS({IF_SPECIES_IN_PARTY, SPECIES_REMORAID})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_MANTINE}),
     },
-#endif //P_GEN_4_CROSS_EVOS
-
     [SPECIES_MANTINE] =
     {
-        .baseHP        = P_UPDATED_STATS >= GEN_7 ? 85 : 65,
-        .baseAttack    = 40,
-        .baseDefense   = 70,
+        .baseHP        = 85,
+        .baseAttack    = 80,
+        .baseDefense   = 140,
         .baseSpeed     = 70,
-        .baseSpAttack  = 80,
-        .baseSpDefense = 140,
-        .types = MON_TYPES(TYPE_WATER, TYPE_FLYING),
+        .baseSpAttack  = 40,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_POISON, TYPE_FIGHTING),
         .catchRate = 25,
-    #if P_UPDATED_EXP_YIELDS >= GEN_7
         .expYield = 170,
-    #elif P_UPDATED_EXP_YIELDS >= GEN_5
-        .expYield = 163,
-    #else
-        .expYield = 168,
-    #endif
-        .evYield_SpDefense = 2,
+        .evYield_Defense = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 25,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1),
-        .abilities = { ABILITY_SWIFT_SWIM, ABILITY_WATER_ABSORB, ABILITY_WATER_VEIL },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .abilities = { ABILITY_POISON_POINT, ABILITY_WATER_VEIL, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .noFlip = P_GBA_STYLE_SPECIES_GFX,
         .speciesName = _("Mantine"),
         .cryId = CRY_MANTINE,
         .natDexNum = NATIONAL_DEX_MANTINE,
-        .categoryName = _("Kite"),
+        .categoryName = _("StingRay"),
         .height = 21,
         .weight = 2200,
         .description = COMPOUND_STRING(
-            "On sunny days, schools of Mantine can be\n"
-            "seen elegantly leaping over the waves.\n"
-            "It is not bothered by the Remoraid that\n"
-            "hitches rides."),
+            "Mantine passaram anos aprendendo a\n"
+            "se defender de contrabandistas, para\n"
+            "que esses pokemon e seus filhotes\n"
+            "nunca mais sejam incomodados."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 342,
@@ -7178,42 +6960,39 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         )
         .levelUpLearnset = sMantineLevelUpLearnset,
         .teachableLearnset = sMantineTeachableLearnset,
-        .eggMoveLearnset = sMantineEggMoveLearnset,
     },
 #endif //P_FAMILY_MANTINE
-
 #if P_FAMILY_SKARMORY
     [SPECIES_SKARMORY] =
     {
         .baseHP        = 65,
-        .baseAttack    = 80,
-        .baseDefense   = 140,
-        .baseSpeed     = 70,
+        .baseAttack    = 110,
+        .baseDefense   = 70,
+        .baseSpeed     = 110,
         .baseSpAttack  = 40,
         .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_STEEL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING),
         .catchRate = 25,
         .expYield = 163,
-        .evYield_Defense = 2,
-        .itemRare = ITEM_METAL_COAT,
+        .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 25,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_KEEN_EYE, ABILITY_STURDY, ABILITY_WEAK_ARMOR },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_KEEN_EYE, ABILITY_DANCER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Skarmory"),
         .cryId = CRY_SKARMORY,
         .natDexNum = NATIONAL_DEX_SKARMORY,
-        .categoryName = _("Armor Bird"),
+        .categoryName = _("Hoatzin"),
         .height = 17,
         .weight = 505,
         .description = COMPOUND_STRING(
-            "A Pokémon that has a body and wings of\n"
-            "steel. People in the past used feathers\n"
-            "fallen from Skarmory to make swords and\n"
-            "knives."),
+            "Skarmory possuem estravagantes penas\n"
+            "coloridas, por isso vários caçadores\n"
+            "vão de atrás desse pokemon, mas\n"
+            "Skarmory revidam com sua bela dança."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 271,
@@ -7249,10 +7028,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sSkarmoryLevelUpLearnset,
         .teachableLearnset = sSkarmoryTeachableLearnset,
         .eggMoveLearnset = sSkarmoryEggMoveLearnset,
-        .formSpeciesIdTable = sSkarmoryFormSpeciesIdTable,
-        .formChangeTable = sSkarmoryFormChangeTable,
     },
-
 #if P_GEN_9_MEGA_EVOLUTIONS
     [SPECIES_SKARMORY_MEGA] =
     {
@@ -7314,7 +7090,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_9_MEGA_EVOLUTIONS
 #endif //P_FAMILY_SKARMORY
-
 #if P_FAMILY_HOUNDOUR
     [SPECIES_HOUNDOUR] =
     {
@@ -7324,28 +7099,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 65,
         .baseSpAttack  = 80,
         .baseSpDefense = 50,
-        .types = MON_TYPES(TYPE_DARK, TYPE_FIRE),
+        .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
         .catchRate = 120,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 66 : 114,
+        .expYield = 66,
         .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = 35,
-        .growthRate = GROWTH_SLOW,
+        .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_EARLY_BIRD, ABILITY_FLASH_FIRE, ABILITY_UNNERVE },
-        .bodyColor = BODY_COLOR_BLACK,
+        .abilities = { ABILITY_EARLY_BIRD, ABILITY_SWEET_VEIL, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Houndour"),
         .cryId = CRY_HOUNDOUR,
         .natDexNum = NATIONAL_DEX_HOUNDOUR,
-        .categoryName = _("Dark"),
+        .categoryName = _("Caramel"),
         .height = 6,
         .weight = 108,
         .description = COMPOUND_STRING(
-            "Houndour communicate with each other\n"
-            "using a variety of cries to corner their\n"
-            "prey. This Pokémon's remarkable teamwork\n"
-            "is simply unparalleled."),
+            "Houndour parecem ser bem mais doces\n"
+            "do que sua contra-parte de Johto,\n"
+            "mas será que esses pokemon são\n"
+            "puros mesmos?"),
         .pokemonScale = 393,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -7381,9 +7156,8 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sHoundourLevelUpLearnset,
         .teachableLearnset = sHoundourTeachableLearnset,
         .eggMoveLearnset = sHoundourEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_HOUNDOOM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_HOUNDOOM}),
     },
-
     [SPECIES_HOUNDOOM] =
     {
         .baseHP        = 75,
@@ -7392,28 +7166,28 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .baseSpeed     = 95,
         .baseSpAttack  = 110,
         .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_DARK, TYPE_FIRE),
+        .types = MON_TYPES(TYPE_DARK, TYPE_FAIRY),
         .catchRate = 45,
-        .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 175 : 204,
+        .expYield = 175,
         .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = 35,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_EARLY_BIRD, ABILITY_FLASH_FIRE, ABILITY_UNNERVE },
-        .bodyColor = BODY_COLOR_BLACK,
+        .abilities = { ABILITY_EARLY_BIRD, ABILITY_SWEET_VEIL, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Houndoom"),
         .cryId = CRY_HOUNDOOM,
         .natDexNum = NATIONAL_DEX_HOUNDOOM,
-        .categoryName = _("Dark"),
+        .categoryName = _("Caramel"),
         .height = 14,
         .weight = 350,
         .description = COMPOUND_STRING(
-            "In a Houndoom pack, the one with its horns\n"
-            "raked sharply back serves a leadership\n"
-            "role. They choose their leader by fighting\n"
-            "among themselves."),
+            "Os Houndoom de Upala não todos\n"
+            "puramente bons, isso depende do seu\n"
+            "treinador, esses pokemon são bem\n"
+            "maleáveis quanto a isso."),
         .pokemonScale = 256,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -7434,12 +7208,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .shinyPalette = gMonShinyPalette_Houndoom,
         .iconSprite = gMonIcon_Houndoom,
         .iconPalIndex = 0,
-#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
-        .frontPicFemale = gMonFrontPic_HoundoomF,
-        .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
-        .backPicFemale = gMonBackPic_HoundoomF,
-        .backPicSizeFemale = MON_COORDS_SIZE(64, 56),
-#endif //P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-5, 13, SHADOW_SIZE_L)
         FOOTPRINT(Houndoom)
@@ -7452,19 +7220,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
             gOverworldPalette_Houndoom,
             gShinyOverworldPalette_Houndoom
         )
-        OVERWORLD_FEMALE(
-            sPicTable_HoundoomF,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
         .levelUpLearnset = sHoundoomLevelUpLearnset,
         .teachableLearnset = sHoundoomTeachableLearnset,
-        .formSpeciesIdTable = sHoundoomFormSpeciesIdTable,
-        .formChangeTable = sHoundoomFormChangeTable,
     },
-
 #if P_MEGA_EVOLUTIONS
     [SPECIES_HOUNDOOM_MEGA] =
     {
@@ -7538,7 +7296,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_HOUNDOUR
-
 #if P_FAMILY_PHANPY
     [SPECIES_PHANPY] =
     {
@@ -7612,7 +7369,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sPhanpyEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_DONPHAN}),
     },
-
     [SPECIES_DONPHAN] =
     {
         .baseHP        = 90,
@@ -7694,7 +7450,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sDonphanTeachableLearnset,
     },
 #endif //P_FAMILY_PHANPY
-
 #if P_FAMILY_STANTLER
     [SPECIES_STANTLER] =
     {
@@ -7769,7 +7524,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_WYRDEER, CONDITIONS({IF_USED_MOVE_X_TIMES, MOVE_PSYSHIELD_BASH, 20})}),
     #endif
     },
-
 #if P_GEN_8_CROSS_EVOS
     [SPECIES_WYRDEER] =
     {
@@ -7836,7 +7590,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_GEN_8_CROSS_EVOS
 #endif //P_FAMILY_STANTLER
-
 #if P_FAMILY_SMEARGLE
     [SPECIES_SMEARGLE] =
     {
@@ -7912,7 +7665,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sSmeargleTeachableLearnset,
     },
 #endif //P_FAMILY_SMEARGLE
-
 #if P_FAMILY_MILTANK
     [SPECIES_MILTANK] =
     {
@@ -7987,7 +7739,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sMiltankEggMoveLearnset,
     },
 #endif //P_FAMILY_MILTANK
-
 #if P_FAMILY_RAIKOU
     [SPECIES_RAIKOU] =
     {
@@ -8069,7 +7820,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sRaikouTeachableLearnset,
     },
 #endif //P_FAMILY_RAIKOU
-
 #if P_FAMILY_ENTEI
     [SPECIES_ENTEI] =
     {
@@ -8150,7 +7900,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sEnteiTeachableLearnset,
     },
 #endif //P_FAMILY_ENTEI
-
 #if P_FAMILY_SUICUNE
     [SPECIES_SUICUNE] =
     {
@@ -8231,7 +7980,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sSuicuneTeachableLearnset,
     },
 #endif //P_FAMILY_SUICUNE
-
 #if P_FAMILY_LARVITAR
     [SPECIES_LARVITAR] =
     {
@@ -8302,7 +8050,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .eggMoveLearnset = sLarvitarEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PUPITAR}),
     },
-
     [SPECIES_PUPITAR] =
     {
         .baseHP        = 70,
@@ -8369,7 +8116,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sPupitarTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 55, SPECIES_TYRANITAR}),
     },
-
     [SPECIES_TYRANITAR] =
     {
         .baseHP        = 100,
@@ -8445,7 +8191,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .formSpeciesIdTable = sTyranitarFormSpeciesIdTable,
         .formChangeTable = sTyranitarFormChangeTable,
     },
-
 #if P_MEGA_EVOLUTIONS
     [SPECIES_TYRANITAR_MEGA] =
     {
@@ -8520,7 +8265,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
     },
 #endif //P_MEGA_EVOLUTIONS
 #endif //P_FAMILY_LARVITAR
-
 #if P_FAMILY_LUGIA
     [SPECIES_LUGIA] =
     {
@@ -8609,7 +8353,6 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .teachableLearnset = sLugiaTeachableLearnset,
     },
 #endif //P_FAMILY_LUGIA
-
 #if P_FAMILY_HO_OH
     [SPECIES_HO_OH] =
     {

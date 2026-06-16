@@ -14,6 +14,7 @@ GraniteCave_1F_EventScript_Hiker::
 
 GraniteCave_1F_EventScript_ReceivedFlash::
 	msgbox GraniteCave_1F_Text_ExplainFlash, MSGBOX_DEFAULT
+	setflag DN_FLAG_DEXNAV_GET 
 	release
 	end
 

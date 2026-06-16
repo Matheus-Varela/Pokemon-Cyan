@@ -1086,12 +1086,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_FLETCHLING] =
     {
         .baseHP        = 45,
-        .baseAttack    = 50,
+        .baseAttack    = 40,
         .baseDefense   = 43,
         .baseSpeed     = 62,
-        .baseSpAttack  = 40,
+        .baseSpAttack  = 50,
         .baseSpDefense = 38,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GROUND),
         .catchRate = 255,
         .expYield = 56,
         .evYield_Speed = 1,
@@ -1100,19 +1100,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_BIG_PECKS, ABILITY_NONE, ABILITY_GALE_WINGS },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GALE_WINGS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Fletchling"),
         .cryId = CRY_FLETCHLING,
         .natDexNum = NATIONAL_DEX_FLETCHLING,
-        .categoryName = _("Tiny Robin"),
+        .categoryName = _("OvenBird"),
         .height = 3,
         .weight = 17,
         .description = COMPOUND_STRING(
-            "This amiable Pokémon is easy to train.\n"
-            "But when battle is joined, it shows its\n"
-            "ferocious side. It's merciless to\n"
-            "intruders that enter its territory."),
+            "Fletchlling carregam bolsas de barro\n"
+            "em suas costas, estando preparados\n"
+            "para qualquer coisa, pelo menos\n"
+            "para o que couber lá dentro."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -1159,12 +1159,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_FLETCHINDER] =
     {
         .baseHP        = 62,
-        .baseAttack    = 73,
+        .baseAttack    = 43,
         .baseDefense   = 55,
-        .baseSpeed     = 84,
-        .baseSpAttack  = 56,
+        .baseSpeed     = 94,
+        .baseSpAttack  = 76,
         .baseSpDefense = 52,
-        .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GROUND),
         .catchRate = 120,
         .expYield = 134,
         .evYield_Speed = 2,
@@ -1173,19 +1173,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_FLAME_BODY, ABILITY_NONE, ABILITY_GALE_WINGS },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GALE_WINGS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Fletchinder"),
         .cryId = CRY_FLETCHINDER,
         .natDexNum = NATIONAL_DEX_FLETCHINDER,
-        .categoryName = _("Ember"),
+        .categoryName = _("OvenBird"),
         .height = 7,
         .weight = 160,
         .description = COMPOUND_STRING(
-            "From its beak, it expels embers that set\n"
-            "the tall grass on fire. Then it pounces on\n"
-            "any bewildered Pokémon that pop out of\n"
-            "the grass."),
+            "Fletchinder conseguem atirar projéteis\n"
+            "de barro com uma velocidade muito\n"
+            "impressionante, e também conta\n"
+            "com uma ótima mira."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -1233,12 +1233,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_TALONFLAME] =
     {
         .baseHP        = 78,
-        .baseAttack    = 81,
+        .baseAttack    = 61,
         .baseDefense   = 71,
         .baseSpeed     = 126,
-        .baseSpAttack  = 74,
+        .baseSpAttack  = 94,
         .baseSpDefense = 69,
-        .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GROUND),
         .catchRate = 45,
         .expYield = 175,
         .evYield_Speed = 3,
@@ -1247,19 +1247,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_FLAME_BODY, ABILITY_NONE, ABILITY_GALE_WINGS },
-        .bodyColor = BODY_COLOR_RED,
+        .abilities = { ABILITY_SPEED_BOOST, ABILITY_GALE_WINGS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Talonflame"),
         .cryId = CRY_TALONFLAME,
         .natDexNum = NATIONAL_DEX_TALONFLAME,
-        .categoryName = _("Scorching"),
+        .categoryName = _("Falcon"),
         .height = 12,
         .weight = 245,
         .description = COMPOUND_STRING(
-            "In the fever of an exciting battle, it\n"
-            "showers embers from the gaps between its\n"
-            "feathers and takes to the air. It finishes\n"
-            "its prey off with a colossal kick."),
+            "Talonflame viajam por toda a região\n"
+            "em segundos, mas onde esse pokemon\n"
+            "se destaca mesmo é na descida,\n"
+            "atingindo qualquer presa rapidamente."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4023,12 +4023,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_SKRELP] =
     {
         .baseHP        = 50,
-        .baseAttack    = 60,
-        .baseDefense   = 60,
+        .baseAttack    = 50,
+        .baseDefense   = 50,
         .baseSpeed     = 30,
-        .baseSpAttack  = 60,
-        .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_POISON, TYPE_WATER),
+        .baseSpAttack  = 70,
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FAIRY),
         .catchRate = 225,
         .expYield = 64,
         .evYield_SpDefense = 1,
@@ -4037,19 +4037,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_DRAGON),
-        .abilities = { ABILITY_POISON_POINT, ABILITY_POISON_TOUCH, ABILITY_ADAPTABILITY },
-        .bodyColor = BODY_COLOR_BROWN,
+        .abilities = { ABILITY_FRIEND_GUARD, ABILITY_ADAPTABILITY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Skrelp"),
         .cryId = CRY_SKRELP,
         .natDexNum = NATIONAL_DEX_SKRELP,
-        .categoryName = _("Mock Kelp"),
+        .categoryName = _("TrumpetFish"),
         .height = 5,
         .weight = 73,
         .description = COMPOUND_STRING(
-            "Camouflaged as rotten kelp, it hides\n"
-            "from foes while storing up power for its\n"
-            "evolution. They spray liquid poison on\n"
-            "prey that approach unawares."),
+            "Skrelp liberam altos gritos para\n"
+            "incentivar seus aliados, o som\n"
+            "poderoso revigora seu espirito\n"
+            "de batalha."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4097,12 +4097,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_DRAGALGE] =
     {
         .baseHP        = 65,
-        .baseAttack    = 75,
+        .baseAttack    = 65,
         .baseDefense   = 90,
         .baseSpeed     = 44,
-        .baseSpAttack  = 97,
+        .baseSpAttack  = 107,
         .baseSpDefense = 123,
-        .types = MON_TYPES(TYPE_POISON, TYPE_DRAGON),
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_FAIRY),
         .catchRate = 55,
         .expYield = 173,
         .evYield_SpDefense = 2,
@@ -4111,19 +4111,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_DRAGON),
-        .abilities = { ABILITY_POISON_POINT, ABILITY_POISON_TOUCH, ABILITY_ADAPTABILITY },
-        .bodyColor = BODY_COLOR_BROWN,
+        .abilities = { ABILITY_FRIEND_GUARD, ABILITY_ADAPTABILITY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Dragalge"),
         .cryId = CRY_DRAGALGE,
         .natDexNum = NATIONAL_DEX_DRAGALGE,
-        .categoryName = _("Mock Kelp"),
+        .categoryName = _("TrumpetFish"),
         .height = 18,
         .weight = 815,
         .description = COMPOUND_STRING(
-            "Their poison is strong enough to eat\n"
-            "through the hull of a tanker. Tales are\n"
-            "told of ships that wander into seas where\n"
-            "Dragalge live, never to return."),
+            "Dragalge são pokemon populares\n"
+            "entre torcidas, são usados para\n"
+            "representar diferentes padrões com\n"
+            "seu corpo, demonstrando confiança."),
         .pokemonScale = 267,
         .pokemonOffset = 2,
         .trainerScale = 286,
@@ -4160,8 +4160,6 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         )
         .levelUpLearnset = sDragalgeLevelUpLearnset,
         .teachableLearnset = sDragalgeTeachableLearnset,
-        .formSpeciesIdTable = sDragalgeFormSpeciesIdTable,
-        .formChangeTable = sDragalgeFormChangeTable,
     },
 
 #if P_GEN_9_MEGA_EVOLUTIONS
@@ -4228,12 +4226,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_CLAUNCHER] =
     {
         .baseHP        = 50,
-        .baseAttack    = 53,
+        .baseAttack    = 43,
         .baseDefense   = 62,
         .baseSpeed     = 44,
-        .baseSpAttack  = 58,
+        .baseSpAttack  = 68,
         .baseSpDefense = 63,
-        .types = MON_TYPES(TYPE_WATER),
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIRE),
         .catchRate = 225,
         .expYield = 66,
         .evYield_SpAttack = 1,
@@ -4242,20 +4240,20 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_WATER_3),
-        .abilities = { ABILITY_MEGA_LAUNCHER, ABILITY_NONE, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_BLUE,
+        .abilities = { ABILITY_MEGA_LAUNCHER, ABILITY_BLAZE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .noFlip = TRUE,
         .speciesName = _("Clauncher"),
         .cryId = CRY_CLAUNCHER,
         .natDexNum = NATIONAL_DEX_CLAUNCHER,
-        .categoryName = _("Water Gun"),
+        .categoryName = _("Shrimp"),
         .height = 5,
         .weight = 83,
         .description = COMPOUND_STRING(
-            "Through controlled expulsions of internal\n"
-            "gas, it can expel water like a pistol shot.\n"
-            "At close distances, it can even shatter\n"
-            "large rocks."),
+            "Dentro da garra de Clauncher, um líquido\n"
+            "azedo ferve a temporaturas perigosas,\n"
+            "para assim, ser disparado como chamas\n"
+            "verdes e explosões."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4305,7 +4303,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .baseSpeed     = 59,
         .baseSpAttack  = 120,
         .baseSpDefense = 89,
-        .types = MON_TYPES(TYPE_WATER),
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIRE),
         .catchRate = 55,
         .expYield = 100,
         .evYield_SpAttack = 2,
@@ -4314,20 +4312,20 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_WATER_3),
-        .abilities = { ABILITY_MEGA_LAUNCHER, ABILITY_NONE, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_BLUE,
+        .abilities = { ABILITY_MEGA_LAUNCHER, ABILITY_BLAZE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .noFlip = TRUE,
         .speciesName = _("Clawitzer"),
         .cryId = CRY_CLAWITZER,
         .natDexNum = NATIONAL_DEX_CLAWITZER,
-        .categoryName = _("Howitzer"),
+        .categoryName = _("Shrimp"),
         .height = 13,
         .weight = 353,
         .description = COMPOUND_STRING(
-            "By expelling water from the nozzle in the\n"
-            "back of its enormous claw, it can move\n"
-            "at a speed of 60 knots. They launch\n"
-            "cannonballs made of water."),
+            "A poderosa garra de Clawitzer se abre,\n"
+            "liberando um odor azedo feito para\n"
+            "afunjentar outros pokemon. Só de chegar\n"
+            "perto já da pra sentir a garganta secar."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4519,7 +4517,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .baseSpeed     = 48,
         .baseSpAttack  = 45,
         .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_DRAGON),
+        .types = MON_TYPES(TYPE_ROCK, TYPE_DARK),
         .catchRate = 45,
         .expYield = 72,
         .evYield_Attack = 1,
@@ -4528,19 +4526,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
-        .abilities = { ABILITY_STRONG_JAW, ABILITY_NONE, ABILITY_STURDY },
-        .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("Tyrunt"),
+        .abilities = { ABILITY_STRONG_JAW, ABILITY_STURDY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
+        .speciesName = _("Sillaia"),
         .cryId = CRY_TYRUNT,
         .natDexNum = NATIONAL_DEX_TYRUNT,
-        .categoryName = _("Royal Heir"),
+        .categoryName = _("Oxalaia"),
         .height = 8,
         .weight = 260,
         .description = COMPOUND_STRING(
-            "Its immense jaws have enough destructive\n"
-            "force that it can chew up a car. If\n"
-            "something happens that it doesn't like,\n"
-            "it throws a tantrum and runs wild."),
+            "Sillaia adoram rodopiar na água,\n"
+            "formando leves a moderados furacões.\n"
+            "É difícil dizer se isso é intencional\n"
+            "ou não."),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4578,18 +4576,18 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .levelUpLearnset = sTyruntLevelUpLearnset,
         .teachableLearnset = sTyruntTeachableLearnset,
         .eggMoveLearnset = sTyruntEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_TYRANTRUM, CONDITIONS({IF_NOT_TIME, TIME_NIGHT})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_TYRANTRUM}),
     },
 
     [SPECIES_TYRANTRUM] =
     {
         .baseHP        = 82,
         .baseAttack    = 121,
-        .baseDefense   = 119,
-        .baseSpeed     = 71,
+        .baseDefense   = 89,
+        .baseSpeed     = 101,
         .baseSpAttack  = 69,
         .baseSpDefense = 59,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_DRAGON),
+        .types = MON_TYPES(TYPE_ROCK, TYPE_DARK),
         .catchRate = 45,
         .expYield = 182,
         .evYield_Attack = 2,
@@ -4598,19 +4596,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
-        .abilities = { ABILITY_STRONG_JAW, ABILITY_NONE, ABILITY_ROCK_HEAD },
+        .abilities = { ABILITY_STRONG_JAW, ABILITY_STURDY, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("Tyrantrum"),
+        .speciesName = _("Oxastorm"),
         .cryId = CRY_TYRANTRUM,
         .natDexNum = NATIONAL_DEX_TYRANTRUM,
-        .categoryName = _("Despot"),
+        .categoryName = _("Oxalaia"),
         .height = 25,
         .weight = 2700,
         .description = COMPOUND_STRING(
-            "Thanks to its gargantuan jaws, which could\n"
-            "shred thick metal plates as if they were\n"
-            "paper, it was invincible in the ancient\n"
-            "world it once inhabited."),
+            "Oxalaia são pokemon brutos e egoistas,\n"
+            "dispostos a passar por cima de qualquer\n"
+            "um para conseguir o que quer.\n"
+            "Normalmente usando sua grande boca."),
         .pokemonScale = 257,
         .pokemonOffset = 10,
         .trainerScale = 423,
@@ -4652,33 +4650,33 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_AMAURA] =
     {
         .baseHP        = 77,
-        .baseAttack    = 59,
-        .baseDefense   = 50,
+        .baseAttack    = 69,
+        .baseDefense   = 70,
         .baseSpeed     = 46,
-        .baseSpAttack  = 67,
-        .baseSpDefense = 63,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_ICE),
+        .baseSpAttack  = 47,
+        .baseSpDefense = 53,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_GROUND),
         .catchRate = 45,
         .expYield = 72,
         .evYield_HP = 1,
-        .genderRatio = PERCENT_FEMALE(12.5),
+        .genderRatio = PERCENT_FEMALE(87.5),
         .eggCycles = 30,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
-        .abilities = { ABILITY_REFRIGERATE, ABILITY_NONE, ABILITY_SNOW_WARNING },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Amaura"),
+        .abilities = { ABILITY_SAND_STREAM, ABILITY_STURDY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Uberabino"),
         .cryId = CRY_AMAURA,
         .natDexNum = NATIONAL_DEX_AMAURA,
-        .categoryName = _("Tundra"),
+        .categoryName = _("Uberabatitan"),
         .height = 13,
         .weight = 252,
         .description = COMPOUND_STRING(
-            "This ancient Pokémon was restored from\n"
-            "part of its body that had been frozen in\n"
-            "ice for over 100 million years. It lived in a\n"
-            "cold land where there were no predators."),
+            "Uberabino correm alegremente pela Terra,\n"
+            "causando tremores sempre que pisa fundo\n"
+            "no chão, mas para esse pokemon parece\n"
+            "ser a melhor parte."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4722,18 +4720,18 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .levelUpLearnset = sAmauraLevelUpLearnset,
         .teachableLearnset = sAmauraTeachableLearnset,
         .eggMoveLearnset = sAmauraEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_AURORUS, CONDITIONS({IF_TIME, TIME_NIGHT})}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_AURORUS}),
     },
 
     [SPECIES_AURORUS] =
     {
         .baseHP        = 123,
-        .baseAttack    = 77,
-        .baseDefense   = 72,
+        .baseAttack    = 97,
+        .baseDefense   = 112,
         .baseSpeed     = 58,
-        .baseSpAttack  = 99,
-        .baseSpDefense = 92,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_ICE),
+        .baseSpAttack  = 59,
+        .baseSpDefense = 72,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_GROUND),
         .catchRate = 45,
         .expYield = 104,
         .evYield_HP = 2,
@@ -4742,19 +4740,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
-        .abilities = { ABILITY_REFRIGERATE, ABILITY_NONE, ABILITY_SNOW_WARNING },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Aurorus"),
+        .abilities = { ABILITY_SAND_STREAM, ABILITY_STURDY, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Mountitan"),
         .cryId = CRY_AURORUS,
         .natDexNum = NATIONAL_DEX_AURORUS,
-        .categoryName = _("Tundra"),
+        .categoryName = _("Uberabatitan"),
         .height = 27,
         .weight = 2250,
         .description = COMPOUND_STRING(
-            "Using the diamond-shaped crystals on its\n"
-            "body it can instantly create a wall of ice\n"
-            "to block an opponent's attack, or encase\n"
-            "them in ice."),
+            "Devido a altura desse pokemon, Mountitan\n"
+            "parecem não ligar a quem estão abaixo,\n"
+            "sendo completamente apático a quem não\n"
+            "consegue chegar ao seu nível."),
         .pokemonScale = 275,
         .pokemonOffset = 7,
         .trainerScale = 256,
@@ -5517,7 +5515,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .baseSpeed     = 38,
         .baseSpAttack  = 50,
         .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_GRASS),
+        .types = MON_TYPES(TYPE_GRASS, TYPE_FIRE),
         .catchRate = 120,
         .expYield = 62,
         .evYield_Attack = 1,
@@ -5526,19 +5524,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_NATURAL_CURE, ABILITY_FRISK, ABILITY_HARVEST },
+        .abilities = { ABILITY_FLAME_BODY, ABILITY_HARVEST, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Phantump"),
         .cryId = CRY_PHANTUMP,
         .natDexNum = NATIONAL_DEX_PHANTUMP,
-        .categoryName = _("Stump"),
+        .categoryName = _("Burned Stump"),
         .height = 4,
         .weight = 70,
         .description = COMPOUND_STRING(
-            "According to legend, medicine to cure\n"
-            "any illness can be made by plucking the\n"
-            "green leaves on its head, brewing them,\n"
-            "and boiling down the liquid."),
+            "Phantump de Upala não veem das almas\n"
+            "de crianças perdidas, são mais como\n"
+            "manifestações ardentes da vida que\n"
+            "foi queimada na floresta."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5576,8 +5574,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .levelUpLearnset = sPhantumpLevelUpLearnset,
         .teachableLearnset = sPhantumpTeachableLearnset,
         .eggMoveLearnset = sPhantumpEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_TRADE, 0, SPECIES_TREVENANT},
-                                {EVO_ITEM, ITEM_LINKING_CORD, SPECIES_TREVENANT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_TREVENANT}),
     },
 
     [SPECIES_TREVENANT] =
@@ -5588,7 +5585,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .baseSpeed     = 56,
         .baseSpAttack  = 65,
         .baseSpDefense = 82,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_GRASS),
+        .types = MON_TYPES(TYPE_GRASS, TYPE_FIRE),
         .catchRate = 60,
         .expYield = 166,
         .evYield_Attack = 2,
@@ -5597,19 +5594,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS, EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_NATURAL_CURE, ABILITY_FRISK, ABILITY_HARVEST },
+        .abilities = { ABILITY_FLAME_BODY, ABILITY_HARVEST, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Trevenant"),
         .cryId = CRY_TREVENANT,
         .natDexNum = NATIONAL_DEX_TREVENANT,
-        .categoryName = _("Elder Tree"),
+        .categoryName = _("Burned Tree"),
         .height = 15,
         .weight = 710,
         .description = COMPOUND_STRING(
-            "Through its roots, it exerts control over\n"
-            "other trees. A deadly curse falls upon\n"
-            "anyone cutting down trees in forests\n"
-            "where Trevenant dwell."),
+            "Trevenant têm ódio, por cada folha\n"
+            "queimada, por cada solo desfigurado,\n"
+            "por cada vida tirada pelas mãos das\n"
+            "pessoas, têm ódio da humanidade."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -6397,21 +6394,15 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
 #endif //P_FAMILY_BERGMITE
 
 #if P_FAMILY_NOIBAT
-#if P_UPDATED_EGG_GROUPS >= GEN_8
-    #define NOIBAT_EGG_GROUPS MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_DRAGON)
-#else
-    #define NOIBAT_EGG_GROUPS MON_EGG_GROUPS(EGG_GROUP_FLYING)
-#endif
-
     [SPECIES_NOIBAT] =
     {
         .baseHP        = 40,
-        .baseAttack    = 30,
+        .baseAttack    = 50,
         .baseDefense   = 35,
         .baseSpeed     = 55,
-        .baseSpAttack  = 45,
-        .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_FLYING, TYPE_DRAGON),
+        .baseSpAttack  = 55,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_STEEL),
         .catchRate = 190,
         .expYield = 49,
         .evYield_Speed = 1,
@@ -6419,20 +6410,19 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = NOIBAT_EGG_GROUPS,
-        .abilities = { ABILITY_FRISK, ABILITY_INFILTRATOR, ABILITY_TELEPATHY },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_PUNK_ROCK, ABILITY_INFILTRATOR, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Noibat"),
         .cryId = CRY_NOIBAT,
         .natDexNum = NATIONAL_DEX_NOIBAT,
-        .categoryName = _("Sound Wave"),
+        .categoryName = _("Music Bat"),
         .height = 5,
         .weight = 80,
         .description = COMPOUND_STRING(
-            "They live in pitch-black caves. Even a\n"
-            "robust wrestler will become dizzy and\n"
-            "unable to stand when exposed to its\n"
-            "200,000-hertz ultrasonic waves."),
+            "Noibat produzem sons criativos de suas\n"
+            "grandes orelhas, atraindo um vasto\n"
+            "publico de pokemon para as escutar."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6481,12 +6471,12 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     [SPECIES_NOIVERN] =
     {
         .baseHP        = 85,
-        .baseAttack    = 70,
-        .baseDefense   = 80,
+        .baseAttack    = 90,
+        .baseDefense   = 70,
         .baseSpeed     = 123,
         .baseSpAttack  = 97,
-        .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_FLYING, TYPE_DRAGON),
+        .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_STEEL),
         .catchRate = 45,
         .expYield = 187,
         .evYield_Speed = 2,
@@ -6494,20 +6484,20 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = NOIBAT_EGG_GROUPS,
-        .abilities = { ABILITY_FRISK, ABILITY_INFILTRATOR, ABILITY_TELEPATHY },
-        .bodyColor = BODY_COLOR_PURPLE,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_DRAGON),
+        .abilities = { ABILITY_PUNK_ROCK, ABILITY_INFILTRATOR, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Noivern"),
         .cryId = CRY_NOIVERN,
         .natDexNum = NATIONAL_DEX_NOIVERN,
-        .categoryName = _("Sound Wave"),
+        .categoryName = _("Music Bat"),
         .height = 15,
         .weight = 850,
         .description = COMPOUND_STRING(
-            "They fly around on moonless nights and\n"
-            "attack careless prey. The ultrasonic\n"
-            "waves it emits from its ears can reduce\n"
-            "a large boulder to pebbles."),
+            "Noivern usam da música de suas\n"
+            "orelhas para reúnir grandes grupos\n"
+            "e os fortalecer, esse senso de\n"
+            "comunidade é o que move o pokemon."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,

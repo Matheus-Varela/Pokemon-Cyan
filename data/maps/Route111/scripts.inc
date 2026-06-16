@@ -719,3 +719,24 @@ Route111_Text_TrainerHillSign:
 	.string "“Scale the heights, you hot-blooded\n"
 	.string "TRAINERS!”$"
 
+Route111_EventScript_FossilSail::
+	lockall
+	checkflag FLAG_HIDDEN_ITEM_ROUTE_111_FOSSIL_PESCOCO
+	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_FossilSail_End
+	giveitem ITEM_SAIL_FOSSIL
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_FossilSail_End
+	setflag FLAG_HIDDEN_ITEM_ROUTE_111_FOSSIL_PESCOCO
+Route111_EventScript_FossilSail_End::
+	releaseall
+	end
+
+Route111_EventScript_FossilJaw::
+	lockall
+	checkflag FLAG_HIDDEN_ITEM_ROUTE_111_FOSSIL_NASAL
+	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_FossilJaw_End
+	giveitem ITEM_JAW_FOSSIL
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_FossilJaw_End
+	setflag FLAG_HIDDEN_ITEM_ROUTE_111_FOSSIL_NASAL
+Route111_EventScript_FossilJaw_End::
+	releaseall
+	end

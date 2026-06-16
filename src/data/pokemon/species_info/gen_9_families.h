@@ -395,33 +395,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_QUAXLY] =
     {
         .baseHP        = 55,
-        .baseAttack    = 65,
+        .baseAttack    = 45,
         .baseDefense   = 45,
         .baseSpeed     = 50,
-        .baseSpAttack  = 50,
+        .baseSpAttack  = 70,
         .baseSpDefense = 45,
         .types = MON_TYPES(TYPE_WATER),
         .catchRate = 45,
         .expYield =  62,
-        .evYield_Attack = 1,
+        .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(12.5),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_WATER_1),
-        .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_MOXIE },
-        .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("Quaxly"),
+        .abilities = { ABILITY_TORRENT, ABILITY_MOXIE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Tulice"),
         .cryId = CRY_QUAXLY,
         .natDexNum = NATIONAL_DEX_QUAXLY,
-        .categoryName = _("Duckling"),
+        .categoryName = _("Toucan"),
         .height = 5,
         .weight = 61,
         .description = COMPOUND_STRING(
-            "Its strong legs let it easily swim\n"
-            "around in even fast-flowing rivers.\n"
-            "It likes to keep things tidy and is\n"
-            "prone to overthinking things."),
+            "Tulice protegem os pokemon a sua\n"
+            "volta, disparando jatos d'água\n"
+            "de alta pressão contra qualquer\n"
+            "que pareça uma ameaça."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -460,33 +460,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_QUAXWELL] =
     {
         .baseHP        = 70,
-        .baseAttack    = 85,
+        .baseAttack    = 55,
         .baseDefense   = 65,
-        .baseSpeed     = 65,
-        .baseSpAttack  = 65,
-        .baseSpDefense = 60,
+        .baseSpeed     = 55,
+        .baseSpAttack  = 95,
+        .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_WATER),
         .catchRate = 45,
         .expYield = 144,
-        .evYield_Attack = 2,
+        .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(12.5),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_WATER_1),
-        .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_MOXIE },
+        .abilities = { ABILITY_TORRENT, ABILITY_MOXIE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Quaxwell"),
+        .speciesName = _("Tuguard"),
         .cryId = CRY_QUAXWELL,
         .natDexNum = NATIONAL_DEX_QUAXWELL,
-        .categoryName = _("Practicing"),
+        .categoryName = _("Toucan"),
         .height = 12,
         .weight = 215,
         .description = COMPOUND_STRING(
-            "The hardworking Quaxwell observes\n"
-            "people and Pokémon from various\n"
-            "regions and incorporates their\n"
-            "movements into its own dance routines."),
+            "Tuguard protegem seus ninhos como\n"
+            "nenhum outro pokemon, quem ousar\n"
+            "chegar pertos dos filhotes sofrerá\n"
+            "um terrível destino."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -524,12 +524,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_QUAQUAVAL] =
     {
         .baseHP        = 85,
-        .baseAttack    = 120,
-        .baseDefense   = 80,
-        .baseSpeed     = 85,
-        .baseSpAttack  = 85,
-        .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_WATER, TYPE_FIGHTING),
+        .baseAttack    = 70,
+        .baseDefense   = 90,
+        .baseSpeed     = 65,
+        .baseSpAttack  = 125,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIRE),
         .catchRate = 45,
         .expYield = 265,
         .evYield_Attack = 3,
@@ -538,19 +538,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_WATER_1),
-        .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_MOXIE },
+        .abilities = { ABILITY_TORRENT, ABILITY_MOXIE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Quaquaval"),
+        .speciesName = _("Procantect"),
         .cryId = CRY_QUAQUAVAL,
         .natDexNum = NATIONAL_DEX_QUAQUAVAL,
-        .categoryName = _("Dancer"),
+        .categoryName = _("Toucan"),
         .height = 18,
         .weight = 619,
         .description = COMPOUND_STRING(
-            "A single kick from a Quaquaval can\n"
-            "send a truck rolling. This Pokémon\n"
-            "uses its powerful legs to perform\n"
-            "striking dances from far-off lands."),
+            "Procantect faram de tudo para\n"
+            "proteger seus aliados, disparando\n"
+            "desde água fervente até as mais\n"
+            "poderosas chamas de seu bico."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1439,7 +1439,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 65,
         .baseSpAttack  = 30,
         .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_FAIRY),
+        .types = MON_TYPES(TYPE_FAIRY, TYPE_ELECTRIC),
         .catchRate = 190,
         .expYield = 62,
         .evYield_Speed = 1,
@@ -1448,19 +1448,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_OWN_TEMPO, ABILITY_NONE, ABILITY_KLUTZ },
-        .bodyColor = BODY_COLOR_YELLOW,
+        .abilities = { ABILITY_OWN_TEMPO, ABILITY_GALVANIZE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Fidough"),
         .cryId = CRY_FIDOUGH,
         .natDexNum = NATIONAL_DEX_FIDOUGH,
-        .categoryName = _("Puppy"),
+        .categoryName = _("Potato"),
         .height = 3,
         .weight = 109,
         .description = COMPOUND_STRING(
-            "This Pokémon is smooth and moist\n"
-            "to the touch. Yeast in Fidough's\n"
-            "breath induces fermentation in the\n"
-            "Pokémon's vicinity."),
+            "Fidough utilizam da eletricidade\n"
+            "de dentro das batatas para criar\n"
+            "seus movimentos, transformando\n"
+            "simples golpes em raios."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1504,7 +1504,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 95,
         .baseSpAttack  = 50,
         .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_FAIRY),
+        .types = MON_TYPES(TYPE_FAIRY, TYPE_ELECTRIC),
         .catchRate = 90,
         .expYield = 167,
         .evYield_Speed = 2,
@@ -1513,19 +1513,18 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_WELL_BAKED_BODY, ABILITY_NONE, ABILITY_AROMA_VEIL },
+        .abilities = { ABILITY_WELL_BAKED_BODY, ABILITY_GALVANIZE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Dachsbun"),
         .cryId = CRY_DACHSBUN,
         .natDexNum = NATIONAL_DEX_DACHSBUN,
-        .categoryName = _("Dog"),
+        .categoryName = _("Potato"),
         .height = 5,
         .weight = 149,
         .description = COMPOUND_STRING(
-            "The pleasant aroma that emanates\n"
-            "from this Pokémon's body helps\n"
-            "wheat grow, so Dachsbun has been\n"
-            "treasured by farming villages."),
+            "Dachsbun armazena energia no purê\n"
+            "em suas costas, pronto para assim\n"
+            "liberá-la através de golpes comuns."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1567,30 +1566,30 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseAttack    = 35,
         .baseDefense   = 45,
         .baseSpeed     = 30,
-        .baseSpAttack  = 58,
-        .baseSpDefense = 51,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_NORMAL),
+        .baseSpAttack  = 51,
+        .baseSpDefense = 58,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 255,
         .expYield = 52,
-        .evYield_SpAttack = 1,
-        .genderRatio = PERCENT_FEMALE(50),
+        .evYield_SpDefense = 1,
+        .genderRatio = PERCENT_FEMALE(90),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
-        .abilities = { ABILITY_EARLY_BIRD, ABILITY_NONE, ABILITY_HARVEST },
-        .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("Smoliv"),
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_SUCTION_CUPS, ABILITY_SHADOW_TAG, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Smolyp"),
         .cryId = CRY_SMOLIV,
         .natDexNum = NATIONAL_DEX_SMOLIV,
-        .categoryName = _("Olive"),
+        .categoryName = _("Polyp"),
         .height = 3,
         .weight = 65,
         .description = COMPOUND_STRING(
-            "This Pokémon converts nutrients\n"
-            "into oil, which it stores in the fruit\n"
-            "on its head. It can easily go a whole\n"
-            "week without eating or drinking."),
+            "Smolyp vagam tristes, como se já\n"
+            "esperassem o pior, mas o que será\n"
+            "de tão ruim que deixa esses pokemon\n"
+            "com essa cara de traumatizado?"),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1623,39 +1622,39 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .levelUpLearnset = sSmolivLevelUpLearnset,
         .teachableLearnset = sSmolivTeachableLearnset,
         .eggMoveLearnset = sSmolivEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 25, SPECIES_DOLLIV}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_DOLLIV}),
     },
 
     [SPECIES_DOLLIV] =
     {
         .baseHP        = 52,
-        .baseAttack    = 53,
+        .baseAttack    = 43,
         .baseDefense   = 60,
         .baseSpeed     = 33,
         .baseSpAttack  = 78,
-        .baseSpDefense = 78,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_NORMAL),
+        .baseSpDefense = 88,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 120,
         .expYield = 124,
-        .evYield_SpAttack = 2,
-        .genderRatio = PERCENT_FEMALE(50),
+        .evYield_SpDefense = 2,
+        .genderRatio = PERCENT_FEMALE(90),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
-        .abilities = { ABILITY_EARLY_BIRD, ABILITY_NONE, ABILITY_HARVEST },
-        .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("Dolliv"),
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_SUCTION_CUPS, ABILITY_SHADOW_TAG, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Dollyp"),
         .cryId = CRY_DOLLIV,
         .natDexNum = NATIONAL_DEX_DOLLIV,
-        .categoryName = _("Olive"),
+        .categoryName = _("Polyp"),
         .height = 6,
         .weight = 119,
         .description = COMPOUND_STRING(
-            "Dolliv shares its tasty, fresh-\n"
-            "scented oil with others. This species\n"
-            "has coexisted with humans since\n"
-            "times long gone."),
+            "Os braços de Dollyp crescem como\n"
+            "ramos, já no caminho de criar\n"
+            "novas vidas. Mas Dollyp ainda se\n"
+            "pergunta: porque eu?"),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1687,39 +1686,39 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         )
         .levelUpLearnset = sDollivLevelUpLearnset,
         .teachableLearnset = sDollivTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_ARBOLIVA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 45, SPECIES_ARBOLIVA}),
     },
 
     [SPECIES_ARBOLIVA] =
     {
         .baseHP        = 78,
-        .baseAttack    = 69,
+        .baseAttack    = 59,
         .baseDefense   = 90,
         .baseSpeed     = 39,
         .baseSpAttack  = 125,
-        .baseSpDefense = 109,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_NORMAL),
+        .baseSpDefense = 119,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 45,
         .expYield = 255,
         .evYield_SpAttack = 3,
-        .genderRatio = PERCENT_FEMALE(50),
+        .genderRatio = PERCENT_FEMALE(90),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
-        .abilities = { ABILITY_SEED_SOWER, ABILITY_NONE, ABILITY_HARVEST },
-        .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("Arboliva"),
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_SUCTION_CUPS, ABILITY_SHADOW_TAG, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Arbocnida"),
         .cryId = CRY_ARBOLIVA,
         .natDexNum = NATIONAL_DEX_ARBOLIVA,
-        .categoryName = _("Olive"),
+        .categoryName = _("Stagnant"),
         .height = 14,
         .weight = 482,
         .description = COMPOUND_STRING(
-            "This Pokémon drives back enemies\n"
-            "by launching its rich, aromatic oil at\n"
-            "them with enough force to smash a\n"
-            "boulder."),
+            "Arbocnida mau se move na maior parte\n"
+            "do tempo, mas está sempre pensando\n"
+            "nos lugares que gostaria de ir, nas\n"
+            "coisas que gostaria de fazer."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1758,12 +1757,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_SQUAWKABILLY_GREEN] =
     {
         .baseHP        = 82,
-        .baseAttack    = 96,
+        .baseAttack    = 106,
         .baseDefense   = 51,
-        .baseSpeed     = 92,
+        .baseSpeed     = 102,
         .baseSpAttack  = 45,
         .baseSpDefense = 51,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 190,
         .expYield = 146,
         .evYield_Attack = 1,
@@ -1772,19 +1771,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_ERRATIC,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_INTIMIDATE, ABILITY_HUSTLE, ABILITY_GUTS },
+        .abilities = { ABILITY_SEED_SOWER, ABILITY_GUTS, ABILITY_NONE },
         .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Squawkabilly"),
         .cryId = CRY_SQUAWKABILLY,
         .natDexNum = NATIONAL_DEX_SQUAWKABILLY,
-        .categoryName = _("Parrot"),
+        .categoryName = _("Macaw"),
         .height = 6,
         .weight = 24,
         .description = COMPOUND_STRING(
-            "Green-feathered flocks hold the\n"
-            "most sway. When they're out\n"
-            "searching for food in the mornings and\n"
-            "evenings, it gets very noisy."),
+            "Verde é a cor da natureza, das\n"
+            "árvores, da grama. Squawkabilly\n"
+            "usa essa cor com respeito e\n"
+            "orgulho."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1823,12 +1822,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_SQUAWKABILLY_BLUE] =
     {
         .baseHP        = 82,
-        .baseAttack    = 96,
+        .baseAttack    = 106,
         .baseDefense   = 51,
-        .baseSpeed     = 92,
+        .baseSpeed     = 102,
         .baseSpAttack  = 45,
         .baseSpDefense = 51,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 190,
         .expYield = 146,
         .evYield_Attack = 1,
@@ -1837,19 +1836,18 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_ERRATIC,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_INTIMIDATE, ABILITY_HUSTLE, ABILITY_GUTS },
+        .abilities = { ABILITY_SEED_SOWER, ABILITY_GUTS, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Squawkabilly"),
         .cryId = CRY_SQUAWKABILLY,
         .natDexNum = NATIONAL_DEX_SQUAWKABILLY,
-        .categoryName = _("Parrot"),
+        .categoryName = _("Macaw"),
         .height = 6,
         .weight = 24,
         .description = COMPOUND_STRING(
-            "The largest of their flocks can\n"
-            "contain more than 50 individuals. They\n"
-            "fly around towns and forests,\n"
-            "searching for food and making a racket."),
+            "Ah azul Oh azul, do mar ao céu,\n"
+            "da tristeza até a paz. Squawkabilly\n"
+            "voa com serenidade e levesa."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1888,12 +1886,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_SQUAWKABILLY_YELLOW] =
     {
         .baseHP        = 82,
-        .baseAttack    = 96,
+        .baseAttack    = 106,
         .baseDefense   = 51,
-        .baseSpeed     = 92,
+        .baseSpeed     = 102,
         .baseSpAttack  = 45,
         .baseSpDefense = 51,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 190,
         .expYield = 146,
         .evYield_Attack = 1,
@@ -1902,19 +1900,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_ERRATIC,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_INTIMIDATE, ABILITY_HUSTLE, ABILITY_SHEER_FORCE },
+        .abilities = { ABILITY_SEED_SOWER, ABILITY_SHEER_FORCE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Squawkabilly"),
         .cryId = CRY_SQUAWKABILLY,
         .natDexNum = NATIONAL_DEX_SQUAWKABILLY,
-        .categoryName = _("Parrot"),
+        .categoryName = _("Macaw"),
         .height = 6,
         .weight = 24,
         .description = COMPOUND_STRING(
-            "These Squawkabilly are hotheaded,\n"
-            "and their fighting style is vicious.\n"
-            "They'll leap within reach of their\n"
-            "foes to engage in close combat."),
+            "Amarelo é uma cor viva, animada,\n"
+            "em contraste com o ciano pacifico\n"
+            "e leve, formam uma combinação\n"
+            "linda em Squawkabilly."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1953,12 +1951,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_SQUAWKABILLY_WHITE] =
     {
         .baseHP        = 82,
-        .baseAttack    = 96,
+        .baseAttack    = 106,
         .baseDefense   = 51,
-        .baseSpeed     = 92,
+        .baseSpeed     = 102,
         .baseSpAttack  = 45,
         .baseSpDefense = 51,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_GRASS),
         .catchRate = 190,
         .expYield = 146,
         .evYield_Attack = 1,
@@ -1967,19 +1965,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_ERRATIC,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_INTIMIDATE, ABILITY_HUSTLE, ABILITY_SHEER_FORCE },
-        .bodyColor = BODY_COLOR_WHITE,
+        .abilities = { ABILITY_SEED_SOWER, ABILITY_SHEER_FORCE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Squawkabilly"),
         .cryId = CRY_SQUAWKABILLY,
         .natDexNum = NATIONAL_DEX_SQUAWKABILLY,
-        .categoryName = _("Parrot"),
+        .categoryName = _("Macaw"),
         .height = 6,
         .weight = 24,
         .description = COMPOUND_STRING(
-            "Though these Squawkabilly are the\n"
-            "fewest in number, they have no\n"
-            "trouble living in towns since they blend\n"
-            "in with the white buildings."),
+            "Vermelho não é só a cor da raiva,\n"
+            "é a cor da compaixão, na vontade.\n"
+            "Squawkabilly tráz essa e outras\n"
+            "cores ao longo de suas belas penas."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -2544,7 +2542,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 70,
         .baseSpAttack  = 55,
         .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_ICE),
         .catchRate = 180,
         .expYield = 56,
         .evYield_Speed = 1,
@@ -2553,19 +2551,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FLYING),
-        .abilities = { ABILITY_WIND_POWER, ABILITY_VOLT_ABSORB, ABILITY_COMPETITIVE },
+        .abilities = { ABILITY_WIND_RIDER, ABILITY_REFRIGERATE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK,
         .speciesName = _("Wattrel"),
         .cryId = CRY_WATTREL,
         .natDexNum = NATIONAL_DEX_WATTREL,
-        .categoryName = _("Storm Petrel"),
+        .categoryName = _("Cold Wing"),
         .height = 4,
         .weight = 36,
         .description = COMPOUND_STRING(
-            "When its wings catch the wind, the\n"
-            "bones within produce electricity.\n"
-            "This Pokémon dives into the ocean,\n"
-            "catching prey by electrocuting them."),
+            "O corpo de Wattrel ainda não se\n"
+            "acostumou com os ares gelados que\n"
+            "gera, então Wattrel estão sempre\n"
+            "resfriados."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -2609,7 +2607,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 125,
         .baseSpAttack  = 105,
         .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_ICE),
         .catchRate = 90,
         .expYield = 172,
         .evYield_Speed = 2,
@@ -2618,8 +2616,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FLYING),
-        .abilities = { ABILITY_WIND_POWER, ABILITY_VOLT_ABSORB, ABILITY_COMPETITIVE },
-        .bodyColor = BODY_COLOR_YELLOW,
+        .abilities = { ABILITY_WIND_RIDER, ABILITY_REFRIGERATE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Kilowattrel"),
         .cryId = CRY_KILOWATTREL,
         .natDexNum = NATIONAL_DEX_KILOWATTREL,
@@ -2627,10 +2625,10 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .height = 14,
         .weight = 386,
         .description = COMPOUND_STRING(
-            "It uses its throat sac to store\n"
-            "electricity generated by its wings.\n"
-            "There's hardly any oil in its feathers,\n"
-            "so it is a poor swimmer."),
+            "Kilowattrel voam pelas costas da\n"
+            "região, ganhando velocidade quando\n"
+            "giram, criando ventos comparáveis\n"
+            "aos do topo do ártico."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -2804,7 +2802,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 75,
         .baseSpAttack  = 40,
         .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_POISON, TYPE_NORMAL),
+        .types = MON_TYPES(TYPE_POISON, TYPE_DARK),
         .catchRate = 190,
         .expYield = 58,
         .evYield_Speed = 1,
@@ -2813,19 +2811,18 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_UNBURDEN, ABILITY_PICKPOCKET, ABILITY_PRANKSTER },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_UNBURDEN, ABILITY_PRANKSTER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Shroodle"),
         .cryId = CRY_SHROODLE,
         .natDexNum = NATIONAL_DEX_SHROODLE,
-        .categoryName = _("Toxic Mouse"),
+        .categoryName = _("Coati"),
         .height = 2,
         .weight = 7,
         .description = COMPOUND_STRING(
-            "To keep enemies away from its\n"
-            "territory, it paints markings around its\n"
-            "nest using a poisonous liquid that\n"
-            "has an acrid odor."),
+            "Shroodle usam seu cuspe colorido para\n"
+            "demarcar seu território, cada Shroodle\n"
+            "tem uma marca única."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -2869,7 +2866,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 110,
         .baseSpAttack  = 80,
         .baseSpDefense = 72,
-        .types = MON_TYPES(TYPE_POISON, TYPE_NORMAL),
+        .types = MON_TYPES(TYPE_POISON, TYPE_DARK),
         .catchRate = 90,
         .expYield = 170,
         .evYield_Speed = 2,
@@ -2878,19 +2875,18 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_UNBURDEN, ABILITY_POISON_TOUCH, ABILITY_PRANKSTER },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_UNBURDEN, ABILITY_PRANKSTER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Grafaiai"),
         .cryId = CRY_GRAFAIAI,
         .natDexNum = NATIONAL_DEX_GRAFAIAI,
-        .categoryName = _("Toxic Monkey"),
+        .categoryName = _("Coati"),
         .height = 7,
         .weight = 272,
         .description = COMPOUND_STRING(
-            "Each Grafaiai paints its own\n"
-            "individual pattern, and it will paint that\n"
-            "same pattern over and over again\n"
-            "throughout its life."),
+            "Grafaiai armazena seu cuspe colorido\n"
+            "em latas de tinta, usando elas para\n"
+            "espalhar suas ideias pelas cidades."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3193,12 +3189,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_KLAWF] =
     {
         .baseHP        = 70,
-        .baseAttack    = 100,
-        .baseDefense   = 115,
-        .baseSpeed     = 75,
+        .baseAttack    = 90,
+        .baseDefense   = 105,
+        .baseSpeed     = 95,
         .baseSpAttack  = 35,
         .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_ROCK),
+        .types = MON_TYPES(TYPE_ROCK, TYPE_POISON),
         .catchRate = 120,
         .expYield = 158,
         .evYield_Defense = 2,
@@ -3206,20 +3202,20 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .eggCycles = 35,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
-        .abilities = { ABILITY_ANGER_SHELL, ABILITY_SHELL_ARMOR, ABILITY_REGENERATOR },
-        .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("Klawf"),
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_POISON_POINT, ABILITY_INTIMIDATE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Ubiraquill"),
         .cryId = CRY_KLAWF,
         .natDexNum = NATIONAL_DEX_KLAWF,
-        .categoryName = _("Ambush"),
+        .categoryName = _("Ubirajara"),
         .height = 13,
-        .weight = 790,
+        .weight = 390,
         .description = COMPOUND_STRING(
-            "Klawf hangs upside-down from\n"
-            "cliffs, waiting for prey. But Klawf can't\n"
-            "remain in this position for long\n"
-            "because its blood rushes to its head."),
+            "Ubiraquill não deixam outros pokemon\n"
+            "se aproximarem, por medo de ser\n"
+            "machucado novamente, por isso é\n"
+            "considerado difícil de treinar."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3709,33 +3705,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_TINKATINK] =
     {
         .baseHP        = 50,
-        .baseAttack    = 45,
-        .baseDefense   = 45,
+        .baseAttack    = 55,
+        .baseDefense   = 65,
         .baseSpeed     = 58,
         .baseSpAttack  = 35,
-        .baseSpDefense = 64,
-        .types = MON_TYPES(TYPE_FAIRY, TYPE_STEEL),
+        .baseSpDefense = 34,
+        .types = MON_TYPES(TYPE_FAIRY, TYPE_GROUND),
         .catchRate = 190,
         .expYield = 59,
-        .evYield_SpDefense = 1,
+        .evYield_Defense = 1,
         .genderRatio = MON_FEMALE,
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
-        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_PICKPOCKET },
-        .bodyColor = BODY_COLOR_PINK,
+        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Tinkatink"),
         .cryId = CRY_TINKATINK,
         .natDexNum = NATIONAL_DEX_TINKATINK,
-        .categoryName = _("Metalsmith"),
+        .categoryName = _("Cassava"),
         .height = 4,
         .weight = 89,
         .description = COMPOUND_STRING(
-            "This Pokémon pounds iron scraps\n"
-            "together to make a hammer. It will\n"
-            "remake the hammer again and again until\n"
-            "it's satisfied with the result."),
+            "Tinkatink selecionam só as melhores\n"
+            "raízes para usar em combate, enquanto\n"
+            "elas podem parecer iguais para gente,\n"
+            "Tinkatink veem a diferença."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3768,39 +3764,39 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .levelUpLearnset = sTinkatinkLevelUpLearnset,
         .teachableLearnset = sTinkatinkTeachableLearnset,
         .eggMoveLearnset = sTinkatinkEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_TINKATUFF}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_TINKATUFF}),
     },
 
     [SPECIES_TINKATUFF] =
     {
         .baseHP        = 65,
-        .baseAttack    = 55,
-        .baseDefense   = 55,
+        .baseAttack    = 65,
+        .baseDefense   = 75,
         .baseSpeed     = 78,
         .baseSpAttack  = 45,
-        .baseSpDefense = 82,
-        .types = MON_TYPES(TYPE_FAIRY, TYPE_STEEL),
+        .baseSpDefense = 52,
+        .types = MON_TYPES(TYPE_FAIRY, TYPE_GROUND),
         .catchRate = 90,
         .expYield = 133,
-        .evYield_SpDefense = 2,
+        .evYield_Defense = 2,
         .genderRatio = MON_FEMALE,
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
-        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_PICKPOCKET },
-        .bodyColor = BODY_COLOR_PINK,
+        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Tinkatuff"),
         .cryId = CRY_TINKATUFF,
         .natDexNum = NATIONAL_DEX_TINKATUFF,
-        .categoryName = _("Hammer"),
+        .categoryName = _("Cassava"),
         .height = 7,
         .weight = 591,
         .description = COMPOUND_STRING(
-            "These Pokémon make their homes in\n"
-            "piles of scrap metal. They test the\n"
-            "strength of each other's hammers by\n"
-            "smashing them together."),
+            "Tinkatuff perceberam que as melhores\n"
+            "raízes são aquelas ainda na terra,\n"
+            "então esses pokemon puxam a raíz\n"
+            "com terra e tudo mesmo."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3832,39 +3828,39 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         )
         .levelUpLearnset = sTinkatuffLevelUpLearnset,
         .teachableLearnset = sTinkatuffTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_TINKATON}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 48, SPECIES_TINKATON}),
     },
 
     [SPECIES_TINKATON] =
     {
         .baseHP        = 85,
-        .baseAttack    = 75,
-        .baseDefense   = 77,
+        .baseAttack    = 95,
+        .baseDefense   = 107,
         .baseSpeed     = 94,
         .baseSpAttack  = 70,
-        .baseSpDefense = 105,
-        .types = MON_TYPES(TYPE_FAIRY, TYPE_STEEL),
+        .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_FAIRY, TYPE_GROUND),
         .catchRate = 45,
         .expYield = 253,
-        .evYield_SpDefense = 3,
+        .evYield_Defense = 3,
         .genderRatio = MON_FEMALE,
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
-        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_PICKPOCKET },
-        .bodyColor = BODY_COLOR_PINK,
+        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_OWN_TEMPO, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Tinkaton"),
         .cryId = CRY_TINKATON,
         .natDexNum = NATIONAL_DEX_TINKATON,
-        .categoryName = _("Hammer"),
+        .categoryName = _("Cassava"),
         .height = 7,
         .weight = 1128,
         .description = COMPOUND_STRING(
-            "The hammer tops 220 pounds, yet it\n"
-            "gets swung around easily by\n"
-            "Tinkaton as it steals whatever it pleases\n"
-            "and carries its plunder back home."),
+            "Tinkaton porta uma enorme clava de\n"
+            "terra e raízes. Mesmo se esse pokemon\n"
+            "destruí-la acertando outros pokemon,\n"
+            "ela a reconstrói logo em seguida."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4031,33 +4027,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_BOMBIRDIER] =
     {
         .baseHP        = 70,
-        .baseAttack    = 103,
-        .baseDefense   = 85,
+        .baseAttack    = 83,
+        .baseDefense   = 65,
         .baseSpeed     = 82,
-        .baseSpAttack  = 60,
+        .baseSpAttack  = 100,
         .baseSpDefense = 85,
-        .types = MON_TYPES(TYPE_FLYING, TYPE_DARK),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_FIRE),
         .catchRate = 25,
         .expYield = 243,
-        .evYield_Attack = 2,
+        .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 35,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_BIG_PECKS, ABILITY_KEEN_EYE, ABILITY_ROCKY_PAYLOAD },
+        .abilities = { ABILITY_BIG_PECKS, ABILITY_KEEN_EYE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Bombirdier"),
         .cryId = CRY_BOMBIRDIER,
         .natDexNum = NATIONAL_DEX_BOMBIRDIER,
-        .categoryName = _("Item Drop"),
+        .categoryName = _("Spoonbill"),
         .height = 15,
         .weight = 429,
         .description = COMPOUND_STRING(
-            "Bombirdier uses the apron on its\n"
-            "chest to bundle up food, which it\n"
-            "carries back to its nest. It enjoys\n"
-            "dropping things that make loud noises."),
+            "Bombirdier conhecem os melhores\n"
+            "temperos da região, os combinando\n"
+            "perfeitamente para criar as mais\n"
+            "maravilhosas receitas."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4097,12 +4093,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_FINIZEN] =
     {
         .baseHP        = 70,
-        .baseAttack    = 45,
+        .baseAttack    = 35,
         .baseDefense   = 40,
         .baseSpeed     = 75,
         .baseSpAttack  = 45,
-        .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_WATER),
+        .baseSpDefense = 50,
+        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC),
         .catchRate = 200,
         .expYield = 63,
         .evYield_Speed = 1,
@@ -4112,7 +4108,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_WATER_2),
         .abilities = { ABILITY_WATER_VEIL, ABILITY_NONE, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_BLUE,
+        .bodyColor = BODY_COLOR_PINK,
         .speciesName = _("Finizen"),
         .cryId = CRY_FINIZEN,
         .natDexNum = NATIONAL_DEX_FINIZEN,
@@ -4120,9 +4116,9 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .height = 13,
         .weight = 602,
         .description = COMPOUND_STRING(
-            "Its water ring is made from\n"
-            "seawater mixed with a sticky fluid that\n"
-            "Finizen secretes from its blowhole."),
+            "Finizen são pokemon curiosos, sempre\n"
+            "querendo saber mais sobre os humanos\n"
+            "e seus costumes."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4161,12 +4157,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_PALAFIN_ZERO] =
     {
         .baseHP        = 100,
-        .baseAttack    = 70,
-        .baseDefense   = 72,
+        .baseAttack    = 50,
+        .baseDefense   = 52,
         .baseSpeed     = 100,
-        .baseSpAttack  = 53,
-        .baseSpDefense = 62,
-        .types = MON_TYPES(TYPE_WATER),
+        .baseSpAttack  = 73,
+        .baseSpDefense = 82,
+        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC),
         .catchRate = 45,
         .expYield = 160,
         .evYield_HP = 2,
@@ -4176,7 +4172,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_WATER_2),
         .abilities = { ABILITY_ZERO_TO_HERO, ABILITY_NONE, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_BLUE,
+        .bodyColor = BODY_COLOR_PINK,
         .speciesName = _("Palafin"),
         .cryId = CRY_FINIZEN,
         .natDexNum = NATIONAL_DEX_PALAFIN,
@@ -4184,10 +4180,10 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .height = 13,
         .weight = 602,
         .description = COMPOUND_STRING(
-            "This Pokémon changes its appearance\n"
-            "if it hears its allies calling for\n"
-            "help. Palafin will never show\n"
-            "anybody its moment of transformation."),
+            "Palafin procuram se aproximar dos\n"
+            "humanos, usando seus poderes\n"
+            "psíquicos para manipulá-los, afim\n"
+            "de parecer que sempre estivesse lá."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4226,12 +4222,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_PALAFIN_HERO] =
     {
         .baseHP        = 100,
-        .baseAttack    = 160,
-        .baseDefense   = 97,
+        .baseAttack    = 100,
+        .baseDefense   = 67,
         .baseSpeed     = 100,
-        .baseSpAttack  = 106,
-        .baseSpDefense = 87,
-        .types = MON_TYPES(TYPE_WATER),
+        .baseSpAttack  = 166,
+        .baseSpDefense = 117,
+        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC),
         .catchRate = 45,
         .expYield = 228,
         .evYield_HP = 2,
@@ -4241,18 +4237,18 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_WATER_2),
         .abilities = { ABILITY_ZERO_TO_HERO, ABILITY_NONE, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_BLUE,
+        .bodyColor = BODY_COLOR_PINK,
         .speciesName = _("Palafin"),
         .cryId = CRY_PALAFIN_HERO,
         .natDexNum = NATIONAL_DEX_PALAFIN,
-        .categoryName = _("Hero"),
+        .categoryName = _("Dolphin"),
         .height = 18,
         .weight = 974,
         .description = COMPOUND_STRING(
-            "This Pokémon's ancient genes have\n"
-            "awakened. It is now so extraordinarily\n"
-            "strong that it can easily lift a\n"
-            "cruise ship with one fin."),
+            "Palafin se passam por galãs para\n"
+            "conquistar moças casadas...\n"
+            "é sério, é isso que eles fazem,\n"
+            "eu queria estar inventando."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4293,33 +4289,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_VAROOM] =
     {
         .baseHP        = 45,
-        .baseAttack    = 70,
+        .baseAttack    = 30,
         .baseDefense   = 63,
         .baseSpeed     = 47,
-        .baseSpAttack  = 30,
+        .baseSpAttack  = 70,
         .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_STEEL, TYPE_POISON),
+        .types = MON_TYPES(TYPE_POISON, TYPE_GROUND),
         .catchRate = 190,
         .expYield = 60,
-        .evYield_Attack = 1,
+        .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_OVERCOAT, ABILITY_NONE, ABILITY_SLOW_START },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_OVERCOAT, ABILITY_STENCH, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Varoom"),
         .cryId = CRY_VAROOM,
         .natDexNum = NATIONAL_DEX_VAROOM,
-        .categoryName = _("Single-Cyl"),
+        .categoryName = _("Tractor"),
         .height = 10,
         .weight = 350,
         .description = COMPOUND_STRING(
-            "The steel section is Varoom's\n"
-            "actual body. This Pokémon clings to\n"
-            "rocks and converts the minerals within\n"
-            "into energy to fuel its activities."),
+            "Varoom correm pelos campos e\n"
+            "plantações da região fingindo ser \n"
+            "um trator humano, com o objetivo de\n"
+            "comer os restos deixados no chão."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4352,39 +4348,39 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .levelUpLearnset = sVaroomLevelUpLearnset,
         .teachableLearnset = sVaroomTeachableLearnset,
         .eggMoveLearnset = sVaroomEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_REVAVROOM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 50, SPECIES_REVAVROOM}),
     },
 
     [SPECIES_REVAVROOM] =
     {
         .baseHP        = 80,
-        .baseAttack    = 119,
+        .baseAttack    = 59,
         .baseDefense   = 90,
         .baseSpeed     = 90,
-        .baseSpAttack  = 54,
+        .baseSpAttack  = 114,
         .baseSpDefense = 67,
-        .types = MON_TYPES(TYPE_STEEL, TYPE_POISON),
+        .types = MON_TYPES(TYPE_POISON, TYPE_GROUND),
         .catchRate = 75,
         .expYield = 175,
-        .evYield_Attack = 2,
+        .evYield_SpAttack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_OVERCOAT, ABILITY_NONE, ABILITY_FILTER },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_OVERCOAT, ABILITY_STENCH, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Revavroom"),
         .cryId = CRY_REVAVROOM,
         .natDexNum = NATIONAL_DEX_REVAVROOM,
-        .categoryName = _("Multi-Cyl"),
+        .categoryName = _("Tractor"),
         .height = 18,
         .weight = 1200,
         .description = COMPOUND_STRING(
-            "It creates a gas out of poison and\n"
-            "minerals from rocks. It then\n"
-            "detonates the gas in its cylinders- now\n"
-            "numbering eight-to generate energy."),
+            "Revavroom levam restos acumulados\n"
+            "orgânicos e de materiais nas suas\n"
+            "costas, com o objetivo de limpar\n"
+            "as terras sujas da região."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4423,12 +4419,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_CYCLIZAR] =
     {
         .baseHP        = 70,
-        .baseAttack    = 95,
+        .baseAttack    = 105,
         .baseDefense   = 65,
         .baseSpeed     = 121,
-        .baseSpAttack  = 85,
+        .baseSpAttack  = 75,
         .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_DRAGON, TYPE_NORMAL),
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_GROUND),
         .catchRate = 190,
         .expYield = 175,
         .evYield_Speed = 2,
@@ -4437,19 +4433,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_SHED_SKIN, ABILITY_NONE, ABILITY_REGENERATOR },
-        .bodyColor = BODY_COLOR_GREEN,
+        .abilities = { ABILITY_SHED_SKIN, ABILITY_SPEED_BOOST, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Cyclizar"),
         .cryId = CRY_CYCLIZAR,
         .natDexNum = NATIONAL_DEX_CYCLIZAR,
-        .categoryName = _("Mount"),
+        .categoryName = _("Motorcycle"),
         .height = 16,
         .weight = 630,
         .description = COMPOUND_STRING(
-            "It can sprint at over 70 mph while\n"
-            "carrying a human. The rider's body\n"
-            "heat warms Cyclizar's back and lifts\n"
-            "the Pokémon's spirit."),
+            "Cyclizar correm em velocidades\n"
+            "extremas em linha reta, mas é\n"
+            "melhor tomar cuidade, se um bicho\n"
+            "desse bate a Terra treme."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4490,11 +4486,11 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     {
         .baseHP        = 70,
         .baseAttack    = 85,
-        .baseDefense   = 145,
+        .baseDefense   = 115,
         .baseSpeed     = 65,
-        .baseSpAttack  = 60,
+        .baseSpAttack  = 90,
         .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_STEEL),
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FIRE),
         .catchRate = 25,
         .expYield = 240,
         .evYield_Defense = 2,
@@ -4503,8 +4499,8 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_EARTH_EATER, ABILITY_NONE, ABILITY_SAND_VEIL },
-        .bodyColor = BODY_COLOR_PINK,
+        .abilities = { ABILITY_EARTH_EATER, ABILITY_FLASH_FIRE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK,
         .speciesName = _("Orthworm"),
         .cryId = CRY_ORTHWORM,
         .natDexNum = NATIONAL_DEX_ORTHWORM,
@@ -4512,10 +4508,10 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .height = 25,
         .weight = 3100,
         .description = COMPOUND_STRING(
-            "When attacked, this Pokémon will\n"
-            "wield the tendrils on its body like\n"
-            "fists and pelt the opponent with a\n"
-            "storm of punches."),
+            "Orthworm navegam pelos trilhos da\n"
+            "região, carregando grandes pedras\n"
+            "de carvão que usa para liberar\n"
+            "chamas e fumaça, muita fumaça..."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4555,33 +4551,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_GLIMMET] =
     {
         .baseHP        = 48,
-        .baseAttack    = 35,
-        .baseDefense   = 42,
+        .baseAttack    = 105,
+        .baseDefense   = 62,
         .baseSpeed     = 60,
-        .baseSpAttack  = 105,
-        .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_POISON),
+        .baseSpAttack  = 35,
+        .baseSpDefense = 40,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_NORMAL),
         .catchRate = 70,
         .expYield = 70,
-        .evYield_SpAttack = 1,
+        .evYield_Attack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 30,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_TOXIC_DEBRIS, ABILITY_NONE, ABILITY_CORROSION },
-        .bodyColor = BODY_COLOR_BLUE,
+        .abilities = { ABILITY_BIG_PECKS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Glimmet"),
         .cryId = CRY_GLIMMET,
         .natDexNum = NATIONAL_DEX_GLIMMET,
-        .categoryName = _("Ore"),
+        .categoryName = _("Shuttlecock"),
         .height = 7,
         .weight = 80,
         .description = COMPOUND_STRING(
-            "Glimmet's toxic mineral crystals\n"
-            "look just like flower petals. This\n"
-            "Pokémon scatters poisonous powder like\n"
-            "pollen to protect itself."),
+            "Glimmet adoram ser atirados para\n"
+            "cima e sentir o vento em suas penas.\n"
+            "Mas se caírem de bico, esses pokemon\n"
+            "começam a girar loucamente."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4621,33 +4617,33 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_GLIMMORA] =
     {
         .baseHP        = 83,
-        .baseAttack    = 55,
-        .baseDefense   = 90,
+        .baseAttack    = 135,
+        .baseDefense   = 100,
         .baseSpeed     = 86,
-        .baseSpAttack  = 130,
-        .baseSpDefense = 81,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_POISON),
+        .baseSpAttack  = 50,
+        .baseSpDefense = 71,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_NORMAL),
         .catchRate = 25,
         .expYield = 184,
-        .evYield_SpAttack = 2,
+        .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 30,
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_TOXIC_DEBRIS, ABILITY_NONE, ABILITY_CORROSION },
-        .bodyColor = BODY_COLOR_BLUE,
+        .abilities = { ABILITY_COLOR_CHANGE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("Glimmora"),
         .cryId = CRY_GLIMMORA,
         .natDexNum = NATIONAL_DEX_GLIMMORA,
-        .categoryName = _("Ore"),
+        .categoryName = _("Shuttlecock"),
         .height = 15,
         .weight = 450,
         .description = COMPOUND_STRING(
-            "Glimmora's petals are made of\n"
-            "crystallized poison energy. It has\n"
-            "recently become evident that these\n"
-            "petals resemble Tera Jewels."),
+            "As penas de Glimmora mudam de\n"
+            "cor como ele bem entender, mas\n"
+            "normalmente sinalizam qual tipo\n"
+            "de energia esse pokemon carrega."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -4680,8 +4676,6 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         )
         .levelUpLearnset = sGlimmoraLevelUpLearnset,
         .teachableLearnset = sGlimmoraTeachableLearnset,
-        .formSpeciesIdTable = sGlimmoraFormSpeciesIdTable,
-        .formChangeTable = sGlimmoraFormChangeTable,
     },
 
 #if P_GEN_9_MEGA_EVOLUTIONS
@@ -4884,7 +4878,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .baseSpeed     = 90,
         .baseSpAttack  = 75,
         .baseSpDefense = 64,
-        .types = MON_TYPES(TYPE_FLYING, TYPE_FIGHTING),
+        .types = MON_TYPES(TYPE_FLYING, TYPE_DRAGON),
         .catchRate = 100,
         .expYield = 175,
         .evYield_Attack = 2,
@@ -4893,19 +4887,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
-        .abilities = { ABILITY_SCRAPPY, ABILITY_TANGLED_FEET, ABILITY_COSTAR },
-        .bodyColor = BODY_COLOR_PINK,
+        .abilities = { ABILITY_COSTAR, ABILITY_TANGLED_FEET, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Flamigo"),
         .cryId = CRY_FLAMIGO,
         .natDexNum = NATIONAL_DEX_FLAMIGO,
-        .categoryName = _("Synchronize"),
+        .categoryName = _("Heron"),
         .height = 16,
         .weight = 370,
         .description = COMPOUND_STRING(
-            "Thanks to a behavior of theirs\n"
-            "known as “synchronizing,” an entire\n"
-            "flock of these Pokémon can attack\n"
-            "simultaneously in perfect harmony."),
+            "Flamigo tem bocas bem estranhas\n"
+            "para um pokemon voador, mas isso\n"
+            "de deve pelos genes de seus\n"
+            "descendentes sendo acordados."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -5075,12 +5069,12 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
     [SPECIES_VELUZA] =
     {
         .baseHP        = 90,
-        .baseAttack    = 102,
-        .baseDefense   = 73,
-        .baseSpeed     = 70,
-        .baseSpAttack  = 78,
-        .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC),
+        .baseAttack    = 112,
+        .baseDefense   = 83,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 58,
+        .baseSpDefense = 45,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIGHTING),
         .catchRate = 100,
         .expYield = 167,
         .evYield_Attack = 2,
@@ -5089,19 +5083,19 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
-        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_NONE, ABILITY_SHARPNESS },
-        .bodyColor = BODY_COLOR_GRAY,
+        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_SHARPNESS, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Veluza"),
         .cryId = CRY_VELUZA,
         .natDexNum = NATIONAL_DEX_VELUZA,
-        .categoryName = _("Jettison"),
+        .categoryName = _("Swordfish"),
         .height = 25,
         .weight = 900,
         .description = COMPOUND_STRING(
-            "Veluza has excellent regenerative\n"
-            "capabilities. It sheds spare flesh\n"
-            "from its body to boost its agility,\n"
-            "then charges at its prey."),
+            "Veluza duelam entre si com suas\n"
+            "lâminas no rosto. Sua face o\n"
+            "protege desses cortes e ataques\n"
+            "de outros pokemon."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
