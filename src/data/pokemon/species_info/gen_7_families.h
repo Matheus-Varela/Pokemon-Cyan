@@ -30,9 +30,9 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .height = 4,
         .weight = 15,
         .description = COMPOUND_STRING(
-            "Esse pokemon sempre em cartar para todos\n"
+            "Esse pokemon ama cartar para todos\n"
             "ouvirem, embora seu tom não esteje tão bom\n"
-            "assim..."),
+            "assim... mas dá uma chance!"),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,

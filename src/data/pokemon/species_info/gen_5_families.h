@@ -3237,10 +3237,10 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .height = 5,
         .weight = 45,
         .description = COMPOUND_STRING(
-            "Tympole vibram suas bochechas desde cedo,\n"
-            "pulando no ritmo desses sons para se comunicar\n"
-            "e avisar os outros sobre perigos, ou será\n"
-            "que não seria para música?"),
+            "Tympole vibram suas bochechas desde\n"
+            "cedo, pulando no ritmo para se comunicar\n"
+            "e avisar os outros sobre perigos, ou\n"
+            "será que não seria para música?"),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -11609,9 +11609,9 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .height = 5,
         .weight = 105,
         .description = COMPOUND_STRING(
-            "Com suas garras afiadas, este Pokémon perfura\n"
-            "sua presa e depois a bica com tudo.\n"
-            "Nas matas, Rufflet é chamado de\n"
+            "Com suas garras afiadas, este Pokémon\n"
+            "perfura sua presa e depois a bica com\n"
+            "tudo. Nas matas, Rufflet é chamado de\n"
             "'Pequeno Açougueiro'."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
