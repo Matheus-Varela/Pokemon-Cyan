@@ -2223,14 +2223,14 @@ static const u16 sCentiskorchFormSpeciesIdTable[] = {
 
 #if P_FAMILY_SINISTEA
 static const u16 sSinisteaFormSpeciesIdTable[] = {
-    SPECIES_SINISTEA_PHONY,
     SPECIES_SINISTEA_ANTIQUE,
+    SPECIES_SINISTEA_PHONY,
     FORM_SPECIES_END,
 };
 
 static const u16 sPolteageistFormSpeciesIdTable[] = {
-    SPECIES_POLTEAGEIST_PHONY,
     SPECIES_POLTEAGEIST_ANTIQUE,
+    SPECIES_POLTEAGEIST_PHONY,
     FORM_SPECIES_END,
 };
 #endif //P_FAMILY_SINISTEA

@@ -765,12 +765,12 @@
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_DWEBBLE"
               },
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_WEEDLE"
               },
               {
                 "min_level": 12,
@@ -1970,7 +1970,7 @@
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_SINISTEA"
+                "species": "SPECIES_SINISTEA_ANTIQUE"
               },
               {
                 "min_level": 6,
@@ -1985,7 +1985,7 @@
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_SINISTEA"
+                "species": "SPECIES_SINISTEA_ANTIQUE"
               },
               {
                 "min_level": 7,
@@ -2000,7 +2000,7 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_SINISTEA"
+                "species": "SPECIES_SINISTEA_ANTIQUE"
               },
               {
                 "min_level": 5,
@@ -2015,7 +2015,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_SINISTEA"
+                "species": "SPECIES_SINISTEA_ANTIQUE"
               },
               {
                 "min_level": 8,
@@ -2884,7 +2884,7 @@
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_NICKIT"
+                "species": "SPECIES_SPOINK"
               },
               {
                 "min_level": 20,
