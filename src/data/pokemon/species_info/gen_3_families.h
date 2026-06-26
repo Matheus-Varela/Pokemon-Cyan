@@ -3095,7 +3095,8 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .description = COMPOUND_STRING(
             "Surskit vivem nas árvores, tentando\n"
             "ao máximo se parecer com um galho.\n"
-            "É uma defesa interessante contra predadores."),
+            "É uma defesa interessante\n"
+            "contra predadores."),
         .pokemonScale = 375,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -7431,10 +7432,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 4,
         .weight = 513,
         .description = COMPOUND_STRING(
-            "Cacnea perambulam felizmente pelo deserto"
-            "da caatinga, mas nunca pelo mesmo lugar.\n"
-            "Parece ser uma característica desse\n"
-            "pokemon, a indecisão."),
+            "Cacnea perambulam felizmente pelo"
+            "deserto da caatinga, mas nunca pelo\n"
+            "mesmo lugar. Parece ser uma parte\n"
+            "desse pokemon, a indecisão."),
         .pokemonScale = 455,
         .pokemonOffset = 20,
         .trainerScale = 256,

@@ -52,7 +52,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .palette = gMonPalette_Rowlet,
         .shinyPalette = gMonShinyPalette_Rowlet,
         .iconSprite = gMonIcon_Rowlet,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, 1, SHADOW_SIZE_S)
         FOOTPRINT(Rowlet)
@@ -122,7 +122,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .palette = gMonPalette_Dartrix,
         .shinyPalette = gMonShinyPalette_Dartrix,
         .iconSprite = gMonIcon_Dartrix,
-        .iconPalIndex = 1,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, 5, SHADOW_SIZE_S)
         FOOTPRINT(Dartrix)
@@ -4309,8 +4309,8 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .weight = 2500,
         .description = COMPOUND_STRING(
             "O corpo de Palossand é coberto por pedras\n"
-            "doces e crocantes, elas oferecem uma proteção\n"
-            "a mais para esse pokemon ansioso."),
+            "doces e crocantes, elas oferecem uma\n"
+            "proteção a mais para esse pokemon ansioso."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,

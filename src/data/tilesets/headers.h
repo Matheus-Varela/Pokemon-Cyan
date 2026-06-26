@@ -1541,3 +1541,14 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+const struct Tileset gTileset_Route_Pampas =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_Route_Pampas,
+    .palettes = gTilesetPalettes_Route_Pampas,
+    .metatiles = gMetatiles_Route_Pampas,
+    .metatileAttributes = gMetatileAttributes_Route_Pampas,
+    .callback = InitTilesetAnim_General,
+};

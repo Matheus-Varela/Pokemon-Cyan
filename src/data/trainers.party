@@ -503,7 +503,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -540,7 +540,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 31
 
 
@@ -3078,7 +3078,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -3204,7 +3204,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 26
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -5045,7 +5045,7 @@ AI: Check Bad Move
 Zigzagoon
 Level: 15
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 17
 
 
@@ -5062,7 +5062,7 @@ Zigzagoon
 Level: 28
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
@@ -5080,7 +5080,7 @@ Zigzagoon
 Level: 31
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
@@ -5098,7 +5098,7 @@ Linoone
 Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
@@ -5116,7 +5116,7 @@ Linoone
 Level: 36
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 38
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
@@ -5466,7 +5466,7 @@ Sneasel
 Level: 21
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 21
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -5484,7 +5484,7 @@ Sneasel
 Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -5502,7 +5502,7 @@ Weavile
 Level: 33
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 33
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
@@ -5520,7 +5520,7 @@ Weavile
 Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
@@ -5538,7 +5538,7 @@ Weavile
 Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
@@ -7423,7 +7423,7 @@ Sneasel
 Level: 26
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 26
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
@@ -7441,7 +7441,7 @@ Sneasel
 Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
@@ -7459,7 +7459,7 @@ Weavile
 Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -7477,7 +7477,7 @@ Weavile
 Level: 35
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 35
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
@@ -10005,7 +10005,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 13
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11928,7 +11928,7 @@ Lurantis
 Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
@@ -11946,7 +11946,7 @@ Lurantis
 Level: 43
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 43
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -11964,7 +11964,7 @@ Lurantis
 Level: 46
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 46
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
@@ -11982,7 +11982,7 @@ Lurantis
 Level: 49
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 49
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
@@ -12000,7 +12000,7 @@ Lurantis
 Level: 52
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
-Polteageist
+SPECIES_POLTEAGEIST_ANTIQUE
 Level: 52
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
@@ -12282,7 +12282,7 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 15
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -13016,7 +13016,7 @@ AI: Check Bad Move
 Fomantis
 Level: 26
 
-Sinistea
+SPECIES_SINISTEA_ANTIQUE
 Level: 26
 
 
