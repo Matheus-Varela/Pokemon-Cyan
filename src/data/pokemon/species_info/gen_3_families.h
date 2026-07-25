@@ -7432,10 +7432,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 4,
         .weight = 513,
         .description = COMPOUND_STRING(
-            "Cacnea perambulam felizmente pelo"
-            "deserto da caatinga, mas nunca pelo\n"
-            "mesmo lugar. Parece ser uma parte\n"
-            "desse pokemon, a indecisão."),
+            "Cacnea perambulam felizmente pelo\n"
+            "deserto da caatinga, até que\n"
+            "param e ficam pensando para onde\n"
+            "ir por horas, maldita indecisão."),
         .pokemonScale = 455,
         .pokemonOffset = 20,
         .trainerScale = 256,
