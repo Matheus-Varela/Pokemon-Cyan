@@ -7,6 +7,9 @@ const u16 gMetatileAttributes_SecretBaseSecondary[] = INCBIN_U16("data/tilesets/
 const u16 gMetatiles_Route_Pampas[] = INCBIN_U16("data/tilesets/primary/route_pampas/metatiles.bin");
 const u16 gMetatileAttributes_Route_Pampas[] = INCBIN_U16("data/tilesets/primary/route_pampas/metatile_attributes.bin");
 
+const u16 gMetatiles_Route_Araucaria[] = INCBIN_U16("data/tilesets/primary/route_araucaria/metatiles.bin");
+const u16 gMetatileAttributes_Route_Araucaria[] = INCBIN_U16("data/tilesets/primary/route_araucaria/metatile_attributes.bin");
+
 #if !IS_FRLG
 
 const u16 gMetatiles_General[] = INCBIN_U16("data/tilesets/primary/general/metatiles.bin");

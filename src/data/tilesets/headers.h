@@ -1552,3 +1552,14 @@ const struct Tileset gTileset_Route_Pampas =
     .metatileAttributes = gMetatileAttributes_Route_Pampas,
     .callback = InitTilesetAnim_General,
 };
+
+const struct Tileset gTileset_Route_Araucaria =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_Route_Araucaria,
+    .palettes = gTilesetPalettes_Route_Araucaria,
+    .metatiles = gMetatiles_Route_Araucaria,
+    .metatileAttributes = gMetatileAttributes_Route_Araucaria,
+    .callback = InitTilesetAnim_General,
+};
