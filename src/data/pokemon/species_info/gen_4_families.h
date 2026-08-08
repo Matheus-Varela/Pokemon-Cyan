@@ -1018,7 +1018,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_BIDOOF,
         .natDexNum = NATIONAL_DEX_BIDOOF,
         .categoryName = _("Capybara"),
-        .height = 5,
+        .height = 12,
         .weight = 200,
         .description = COMPOUND_STRING(
             "Capeace está sempre com sono,\n"
@@ -1091,7 +1091,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_BIBAREL,
         .natDexNum = NATIONAL_DEX_BIBAREL,
         .categoryName = _("Capybara"),
-        .height = 10,
+        .height = 30,
         .weight = 1505,
         .description = COMPOUND_STRING(
             "Os sonhos protegem a mente de\n"
@@ -2729,7 +2729,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .trainerOffset = 0,
         .frontPic = gMonFrontPic_Cherubi,
         .frontPicSize = MON_COORDS_SIZE(40, 32),
-        .frontPicYOffset = 16,
+        .frontPicYOffset = 14,
         .frontAnimFrames = ANIM_FRAMES(
             ANIMCMD_FRAME(0, 5),
             ANIMCMD_FRAME(1, 5),
@@ -2749,9 +2749,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Cherubi,
         .shinyPalette = gMonShinyPalette_Cherubi,
         .iconSprite = gMonIcon_Cherubi,
-        .iconPalIndex = 1,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
-        SHADOW(-4, -2, SHADOW_SIZE_S)
+        SHADOW(-1, -2, SHADOW_SIZE_S)
         FOOTPRINT(Cherubi)
         OVERWORLD(
             sPicTable_Cherubi,
